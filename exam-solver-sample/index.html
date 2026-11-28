@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>2022학년도 6월 평가원 수학 11번 풀이</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./katex/katex.min.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #e9e6df;
+      font-family: "Gaegu", "Noto Sans KR", sans-serif;
+    }
+
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #e9e6df;
+    }
+
+    /* 시험지 원본 좌표계 (2023 x 2864) */
+    #paper-stage {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 2023px;
+      height: 2864px;
+      transform-origin: 0 0;
+      background: #ffffff;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.22);
+    }
+
+    #exam-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 2023px;
+      height: 2864px;
+      display: block;
+      user-select: none;
+    }
+
+    #paper-grain {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 60% 45%, rgba(255, 252, 245, 0.03), rgba(0, 0, 0, 0.04));
+      pointer-events: none;
+    }
+
+    /* SVG 펜 스트로크 레이어 */
+    #ink-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 2023px;
+      height: 2864px;
+      pointer-events: none;
+      overflow: visible;
+    }
+
+    /* 11번 문제 하단 여백 풀이 영역 (종이 좌표계 기준) */
+    #solution-zone {
+      position: absolute;
+      left: 1052px;
+      top: 1680px;
+      width: 870px;
+      color: #163a8a;
+      font-family: "Gaegu", cursive, sans-serif;
+      pointer-events: none;
+    }
+
+    .sol-line-wrap {
+      position: relative;
+      margin-bottom: 10px;
+    }
+
+    .sol-line-wrap.math-row {
+      margin-bottom: 13px;
+      padding-left: 16px;
+    }
+
+    .sol-line-wrap.math-indent {
+      margin-bottom: 13px;
+      padding-left: 108px;
+    }
+
+    .write-reveal {
+      display: inline-block;
+      overflow: hidden;
+      white-space: nowrap;
+      vertical-align: top;
+    }
+
+    .sol-text {
+      display: inline-block;
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 1.38;
+      color: #163a8a;
+      letter-spacing: 0.1px;
+    }
+
+    .sol-text .katex {
+      font-size: 0.86em;
+      color: #163a8a;
+    }
+
+    .sol-math {
+      display: inline-block;
+      font-size: 22px;
+      line-height: 1.45;
+      color: #163a8a;
+    }
+
+    .sol-math .katex {
+      font-size: 1.0em;
+      color: #163a8a;
+    }
+
+    .sol-final {
+      display: inline-block;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #c81e1e;
+    }
+
+    .sol-final .katex {
+      font-size: 1.05em;
+      color: #c81e1e;
+    }
+
+    /* 움직이는 볼펜 SVG (펜촉이 정확히 (0, 0)) */
+    #pen-cursor {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 240px;
+      height: 240px;
+      overflow: visible;
+      pointer-events: none;
+      opacity: 0;
+      transform-origin: 0 0;
+      filter: drop-shadow(8px 14px 12px rgba(0, 0, 0, 0.25));
+      z-index: 50;
+    }
+
+    /* 상단 문항 배지 (화면 고정) */
+    #top-badge {
+      position: absolute;
+      top: 22px;
+      left: 32px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: rgba(20, 32, 62, 0.86);
+      color: #f8fafc;
+      font-family: "Noto Sans KR", sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+      opacity: 0;
+      z-index: 80;
+    }
+  </style>
+</head>
+<body>
+  <div
+    id="root"
+    data-composition-id="root"
+    data-start="0"
+    data-duration="24"
+    data-width="1080"
+    data-height="1920"
+    data-fps="30"
+  >
+    <!-- 시험지 + 필기 통합 스테이지 (원본 2023x2864 좌표계) -->
+    <div id="paper-stage" class="clip" data-start="0" data-duration="24" data-track-index="0">
+      <img id="exam-bg" src="./assets/exam-page-2.png" alt="2022학년도 6월 평가원 수학 2페이지" />
+      <div id="paper-grain"></div>
+
+      <!-- 손글씨 SVG 스트로크 (밑줄, 정답 동그라미 & 체크) -->
+      <svg id="ink-svg" viewBox="0 0 2023 2864">
+        <!-- 1) 문제 조건 밑줄: ∫_0^1 f(x)dx = 1/6 -->
+        <path
+          id="ul-cond1"
+          d="M 1388 1066 Q 1495 1072 1605 1063"
+          fill="none"
+          stroke="#1d4ed8"
+          stroke-width="6"
+          stroke-linecap="round"
+        />
+
+        <!-- 2) 조건 (나) 밑줄: g(x+2) = g(x) -->
+        <path
+          id="ul-cond2"
+          d="M 1438 1446 Q 1535 1451 1636 1443"
+          fill="none"
+          stroke="#dc2626"
+          stroke-width="6"
+          stroke-linecap="round"
+        />
+
+        <!-- 3) 정답 ② 동그라미 (② 중심: x=1281, y=1523) -->
+        <path
+          id="ans-circle"
+          d="M 1295 1492 C 1255 1488 1244 1528 1262 1548 C 1284 1568 1326 1544 1316 1508 C 1308 1485 1278 1486 1268 1498"
+          fill="none"
+          stroke="#dc2626"
+          stroke-width="8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+
+        <!-- 4) 정답 ② 위 빨간 체크 마크 -->
+        <path
+          id="ans-check"
+          d="M 1252 1515 L 1278 1546 L 1348 1476"
+          fill="none"
+          stroke="#dc2626"
+          stroke-width="9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+
+      <!-- kice-2021-06.md L446-L474 원문 해설 -->
+      <div id="solution-zone">
+        <div class="sol-line-wrap">
+          <div class="write-reveal" data-dur="1.45">
+            <span class="sol-text">함수 <span class="math" data-tex="g(x)"></span>는 구간 <span class="math" data-tex="(-1, 1]"></span>에 대해 정의되어 있고, 조건 (나)에서 주기가 <span class="math" data-tex="2"></span>인 함수이므로</span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap">
+          <div class="write-reveal" data-dur="1.05">
+            <span class="sol-text">연속성을 먼저 판단하자. <span class="math" data-tex="x=0"></span>에서의 연속성을 판단하면</span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="0.95">
+            <span class="sol-math"><span class="math" data-tex="\lim_{x \to 0-} g(x)=-f(1)+1=0"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="0.95">
+            <span class="sol-math"><span class="math" data-tex="\lim_{x \to 0+} g(x)=g(0)=f(0)=0"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap">
+          <div class="write-reveal" data-dur="0.9">
+            <span class="sol-text">마찬가지로 <span class="math" data-tex="x=-1"></span>에서의 연속성을 판단하면</span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="1.1">
+            <span class="sol-math"><span class="math" data-tex="\lim_{x \to -1-} g(x)=\lim_{x \to 1-} g(x)=f(1)=1"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="0.95">
+            <span class="sol-math"><span class="math" data-tex="\lim_{x \to -1+} g(x)=-f(0)+1=1"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap">
+          <div class="write-reveal" data-dur="1.35">
+            <span class="sol-text">따라서 <span class="math" data-tex="g(x)"></span>는 <span class="math" data-tex="x=0"></span>, <span class="math" data-tex="x=-1"></span>에서 연속이므로 모든 실수에서 연속임을 알 수 있다.</span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap" style="margin-top: 14px;">
+          <div class="write-reveal" data-dur="1.15">
+            <span class="sol-text">구하는 <span class="math" data-tex="\int_{-3}^{2} g(x)\,dx"></span>는 주기가 <span class="math" data-tex="2"></span>인 성질에 따라 구간을 나누면</span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="1.4">
+            <span class="sol-math"><span class="math" data-tex="\int_{-3}^{2} g(x)\,dx=3\int_{-1}^{0} g(x)\,dx+2\int_{0}^{1} g(x)\,dx \cdots\cdots"></span> <span style="font-family: 'Gaegu', sans-serif; font-weight: 700;">㉠</span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap">
+          <div class="write-reveal" data-dur="0.55">
+            <span class="sol-text">임을 알 수 있다.</span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="1.2">
+            <span class="sol-math"><span class="math" data-tex="\int_{-1}^{0} g(x) = \int_{-1}^{0} \left\{ -f(x+1)+1 \right\} dx"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-indent">
+          <div class="write-reveal" data-dur="1.15">
+            <span class="sol-math"><span class="math" data-tex="=-\int_{-1}^{0} f(x+1)\,dx + \int_{-1}^{0} 1\,dx"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-indent">
+          <div class="write-reveal" data-dur="1.05">
+            <span class="sol-math"><span class="math" data-tex="=-\int_{0}^{1} f(x)\,dx + 1 = \frac{5}{6}"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="0.95">
+            <span class="sol-math"><span class="math" data-tex="\int_{0}^{1} g(x) = \int_{0}^{1} f(x)\,dx = \frac{1}{6}"></span></span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap" style="margin-top: 12px;">
+          <div class="write-reveal" data-dur="0.85">
+            <span class="sol-text">그러므로 이 값을 ㉠에 대입하면</span>
+          </div>
+        </div>
+
+        <div class="sol-line-wrap math-row">
+          <div class="write-reveal" data-dur="1.25" data-color="red">
+            <span class="sol-final"><span class="math" data-tex="\int_{-3}^{2} g(x)\,dx = 3 \times \frac{5}{6} + 2 \times \frac{1}{6} = \frac{17}{6}"></span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 움직이는 볼펜 SVG (펜촉 끝점이 정확히 (0, 0)) -->
+      <svg id="pen-cursor" viewBox="0 0 240 240">
+        <g transform="rotate(-42)">
+          <polygon points="0,0 22,-6 22,6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5" />
+          <circle id="pen-tip-ink" cx="2" cy="0" r="2.2" fill="#163a8a" />
+          <rect x="22" y="-8" width="40" height="16" rx="3" fill="#1e293b" />
+          <rect id="pen-body" x="62" y="-9" width="136" height="18" rx="5" fill="#1d4ed8" />
+          <rect x="66" y="-5" width="128" height="3.5" rx="2" fill="rgba(255,255,255,0.35)" />
+          <rect x="142" y="-12" width="44" height="3.5" rx="2" fill="#94a3b8" />
+        </g>
+      </svg>
+    </div>
+
+    <!-- 화면 좌상단 문항 배지 -->
+    <div id="top-badge" class="clip" data-start="0" data-duration="24" data-track-index="1">
+      2022학년도 6월 평가원 · 수학 11번 (4점)
+    </div>
+
+    <!-- 배경음: 필기 사각사각 소리 (pen_writing.mp3 = 6.55s) -->
+    <audio
+      id="pen-audio-1"
+      class="clip"
+      src="./assets/pen_writing.mp3"
+      data-start="1.2"
+      data-duration="6.2"
+      data-volume="0.88"
+      data-fade-in="0.2"
+      data-fade-out="0.3"
+      data-track-index="2"
+    ></audio>
+    <audio
+      id="pen-audio-2"
+      class="clip"
+      src="./assets/pen_writing.mp3"
+      data-start="7.2"
+      data-duration="6.2"
+      data-volume="0.88"
+      data-fade-in="0.2"
+      data-fade-out="0.3"
+      data-track-index="3"
+    ></audio>
+    <audio
+      id="pen-audio-3"
+      class="clip"
+      src="./assets/pen_writing.mp3"
+      data-start="13.2"
+      data-duration="6.2"
+      data-volume="0.88"
+      data-fade-in="0.2"
+      data-fade-out="0.3"
+      data-track-index="4"
+    ></audio>
+    <audio
+      id="pen-audio-4"
+      class="clip"
+      src="./assets/pen_writing.mp3"
+      data-start="19.2"
+      data-duration="3.8"
+      data-media-start="0.3"
+      data-volume="0.92"
+      data-fade-in="0.15"
+      data-fade-out="0.45"
+      data-track-index="5"
+    ></audio>
+  </div>
+
+  <script src="./katex/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script>
+    // 1. KaTeX 수식 동기 렌더링 (output: "html"로 MathML 중복 출력 원천 차단)
+    document.querySelectorAll(".math").forEach((el) => {
+      const tex = el.getAttribute("data-tex") || "";
+      katex.render(tex, el, {
+        output: "html",
+        throwOnError: false,
+        displayMode: false
+      });
+    });
+
+    // 2. 각 필기 줄의 실제 폭과 종이 좌표 측정 후 width: 0으로 초기화
+    const zone = document.getElementById("solution-zone");
+    const zoneLeft = zone.offsetLeft;
+    const zoneTop = zone.offsetTop;
+
+    const lineItems = Array.from(document.querySelectorAll(".write-reveal")).map((el) => {
+      const wrap = el.parentElement;
+      const style = window.getComputedStyle(wrap);
+      const padLeft = parseFloat(style.paddingLeft) || 0;
+      const w = Math.ceil(el.scrollWidth) + 8;
+      const h = el.offsetHeight;
+      const x = zoneLeft + wrap.offsetLeft + padLeft;
+      const y = zoneTop + wrap.offsetTop + Math.round(h * 0.62);
+      const dur = parseFloat(el.getAttribute("data-dur") || "1.0");
+      const isRed = el.getAttribute("data-color") === "red";
+      gsap.set(el, { width: 0 });
+      return { el, x, y, w, dur, isRed };
+    });
+
+    // 3. SVG 경로 stroke-dasharray 초기화 (시작 전 round cap 점 노출 방지)
+    function prepStroke(selector) {
+      const path = document.querySelector(selector);
+      const len = path.getTotalLength();
+      gsap.set(path, {
+        strokeDasharray: len,
+        strokeDashoffset: len,
+        opacity: 0
+      });
+      return { path, len };
+    }
+
+    const ulCond1 = prepStroke("#ul-cond1");
+    const ulCond2 = prepStroke("#ul-cond2");
+    const ansCircle = prepStroke("#ans-circle");
+    const ansCheck = prepStroke("#ans-check");
+
+    // 4. GSAP 타임라인 구성 (paused: true 필수)
+    const tl = gsap.timeline({ paused: true });
+
+    // 초기 카메라: 시험지 2페이지 전체가 중앙에 보이게
+    gsap.set("#paper-stage", {
+      scale: 0.533,
+      x: 1,
+      y: 196
+    });
+
+    // 0.1s ~ 1.15s: 11번 문제 + 하단 넓은 풀이 여백(y: 860~2640)이 모두 들어오게 줌인
+    tl.to("#paper-stage", {
+      scale: 1.07,
+      x: -1085,
+      y: -890,
+      duration: 1.05,
+      ease: "power3.inOut"
+    }, 0.1);
+
+    tl.to("#top-badge", {
+      opacity: 1,
+      duration: 0.45,
+      ease: "power2.out"
+    }, 0.75);
+
+    // 펜 등장 및 조건 밑줄 긋기 (1.2s ~ 2.35s)
+    tl.set("#pen-cursor", { x: 1388, y: 1066, opacity: 0 }, 1.18);
+    tl.to("#pen-cursor", { opacity: 1, duration: 0.12 }, 1.18);
+
+    tl.set(ulCond1.path, { opacity: 0.85 }, 1.28);
+    tl.to(ulCond1.path, { strokeDashoffset: 0, duration: 0.42, ease: "power1.inOut" }, 1.28);
+    tl.to("#pen-cursor", { x: 1605, y: 1063, duration: 0.42, ease: "power1.inOut" }, 1.28);
+
+    // 빨간 펜으로 조건 (나) 밑줄
+    tl.to("#pen-cursor", { x: 1438, y: 1446, duration: 0.2, ease: "power2.inOut" }, 1.72);
+    tl.set("#pen-body", { attr: { fill: "#dc2626" } }, 1.82);
+    tl.set("#pen-tip-ink", { attr: { fill: "#dc2626" } }, 1.82);
+    tl.set(ulCond2.path, { opacity: 0.85 }, 1.94);
+    tl.to(ulCond2.path, { strokeDashoffset: 0, duration: 0.42, ease: "power1.inOut" }, 1.94);
+    tl.to("#pen-cursor", { x: 1636, y: 1443, duration: 0.42, ease: "power1.inOut" }, 1.94);
+
+    // 파란 펜 복귀 후 17줄 원문 해설 순차 필기
+    tl.set("#pen-body", { attr: { fill: "#1d4ed8" } }, 2.42);
+    tl.set("#pen-tip-ink", { attr: { fill: "#163a8a" } }, 2.42);
+
+    let cursorTime = 2.55;
+    lineItems.forEach((item) => {
+      if (item.isRed) {
+        tl.set("#pen-body", { attr: { fill: "#dc2626" } }, cursorTime - 0.14);
+        tl.set("#pen-tip-ink", { attr: { fill: "#dc2626" } }, cursorTime - 0.14);
+      }
+
+      // 줄 시작 위치로 펜 이동
+      tl.to("#pen-cursor", {
+        x: item.x,
+        y: item.y,
+        duration: 0.12,
+        ease: "power2.out"
+      }, Math.max(0, cursorTime - 0.13));
+
+      // 글씨 드러나기
+      tl.to(item.el, {
+        width: item.w,
+        duration: item.dur,
+        ease: "none"
+      }, cursorTime);
+
+      // 펜촉 추적 (미세한 필기 진동 포함)
+      const steps = Math.max(4, Math.round(item.dur * 6));
+      const stepDur = item.dur / steps;
+      for (let i = 1; i <= steps; i++) {
+        const ratio = i / steps;
+        const jitterY = i % 2 === 0 ? -4 : 4;
+        tl.to("#pen-cursor", {
+          x: item.x + item.w * ratio,
+          y: item.y + jitterY,
+          duration: stepDur,
+          ease: "none"
+        }, cursorTime + (i - 1) * stepDur);
+      }
+
+      cursorTime += item.dur + 0.08;
+    });
+
+    // 모든 풀이 완료 후(약 21.8s) 선지 ②로 펜 이동 -> 빨간 동그라미 + 체크
+    const checkStart = Math.min(cursorTime + 0.1, 21.85);
+    tl.to("#pen-cursor", {
+      x: 1295,
+      y: 1492,
+      duration: 0.32,
+      ease: "power2.inOut"
+    }, checkStart);
+
+    const circleAt = checkStart + 0.35;
+    tl.set(ansCircle.path, { opacity: 1 }, circleAt);
+    tl.to(ansCircle.path, {
+      strokeDashoffset: 0,
+      duration: 0.45,
+      ease: "power1.inOut"
+    }, circleAt);
+    tl.to("#pen-cursor", { x: 1255, y: 1532, duration: 0.15, ease: "none" }, circleAt);
+    tl.to("#pen-cursor", { x: 1315, y: 1540, duration: 0.15, ease: "none" }, circleAt + 0.15);
+    tl.to("#pen-cursor", { x: 1280, y: 1495, duration: 0.15, ease: "none" }, circleAt + 0.30);
+
+    const tickAt = circleAt + 0.5;
+    tl.set(ansCheck.path, { opacity: 1 }, tickAt);
+    tl.to(ansCheck.path, {
+      strokeDashoffset: 0,
+      duration: 0.28,
+      ease: "power2.out"
+    }, tickAt);
+    tl.to("#pen-cursor", { x: 1278, y: 1546, duration: 0.11, ease: "none" }, tickAt);
+    tl.to("#pen-cursor", { x: 1348, y: 1476, duration: 0.17, ease: "power2.out" }, tickAt + 0.11);
+
+    // 펜 퇴장
+    tl.to("#pen-cursor", {
+      x: 1440,
+      y: 1380,
+      opacity: 0,
+      duration: 0.35,
+      ease: "power2.in"
+    }, tickAt + 0.35);
+
+    // HyperFrames 런타임 등록
+    window.__timelines = window.__timelines || {};
+    window.__timelines["root"] = tl;
+  </script>
+</body>
+</html>

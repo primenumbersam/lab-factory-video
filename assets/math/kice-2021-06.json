@@ -1,0 +1,2248 @@
+[
+  {
+    "id": "kice-2021-06-common-01",
+    "meta": {
+      "id": "kice-2021-06-common-01",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 1번",
+      "track": "공통",
+      "question_no": 1,
+      "paper_question_no": 1,
+      "score": 2,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$2 ^{\\sqrt{3}} \\times 2 ^{2- \\sqrt{3}}$의 값은?\n① $\\sqrt{2}$\n② $2$\n③ $2 \\sqrt{2}$\n④ $4$\n⑤ $4 \\sqrt{2}$",
+      "stem": "$2 ^{\\sqrt{3}} \\times 2 ^{2- \\sqrt{3}}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\sqrt{2}$",
+      "② $2$",
+      "③ $2 \\sqrt{2}$",
+      "④ $4$",
+      "⑤ $4 \\sqrt{2}$"
+    ],
+    "answer": "④",
+    "solution": {
+      "text": "$2 ^{\\sqrt{3}} \\times 2 ^{2- \\sqrt{3}} =2 ^{\\sqrt{3} +2- \\sqrt{3}} =4$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-02",
+    "meta": {
+      "id": "kice-2021-06-common-02",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 2번",
+      "track": "공통",
+      "question_no": 2,
+      "paper_question_no": 2,
+      "score": 2,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "함수$f \\left( x \\right)$가\n$f'\\left( x \\right) =3x ^{2} -2x , f \\left( 1 \\right) =1$\n을 만족시킬 때,$f \\left( 2 \\right)$의 값은?\n① $1$\n② $2$\n③ $3$\n④ $4$\n⑤ $5$",
+      "stem": "함수$f \\left( x \\right)$가\n$f'\\left( x \\right) =3x ^{2} -2x , f \\left( 1 \\right) =1$\n을 만족시킬 때,$f \\left( 2 \\right)$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $1$",
+      "② $2$",
+      "③ $3$",
+      "④ $4$",
+      "⑤ $5$"
+    ],
+    "answer": "⑤",
+    "solution": {
+      "text": "양변을$x$에 대해 적분하면\n\n$f(x) =x^{3}-x^{2}+C$\n\n$f(1) =1-1+C=1$,$C=1$\n\n$f(x) =x^{3}-x^{2}+1$\n\n$f(2) =8-4+1 =5$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-03",
+    "meta": {
+      "id": "kice-2021-06-common-03",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 3번",
+      "track": "공통",
+      "question_no": 3,
+      "paper_question_no": 3,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$\\pi <\\theta < \\frac{3}{2} \\pi$인$\\theta$에 대하여$\\tan \\theta = \\frac{12}{5}$일 때,$\\sin \\theta +\\cos \\theta$의 값은?\n① $- \\frac{17}{13}$\n② $- \\frac{7}{13}$\n③ $0$\n④ $\\frac{7}{13}$\n⑤ $\\frac{17}{13}$",
+      "stem": "$\\pi <\\theta < \\frac{3}{2} \\pi$인$\\theta$에 대하여$\\tan \\theta = \\frac{12}{5}$일 때,$\\sin \\theta +\\cos \\theta$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $- \\frac{17}{13}$",
+      "② $- \\frac{7}{13}$",
+      "③ $0$",
+      "④ $\\frac{7}{13}$",
+      "⑤ $\\frac{17}{13}$"
+    ],
+    "answer": "①",
+    "solution": {
+      "text": "$\\theta$가 제$3$사분면의 각이고$\\tan \\theta =\\frac{12}{5}$이므로${\\mathrm{P}} (-5, -12)$라 하면 점${\\mathrm{O}}$에서 점${\\mathrm{P}}$까지의 거리\n\n$r= \\overline{{\\mathrm{OP}} }= \\sqrt{(-5)^{2}+(-12)^{2}}=13$\n\n\n![3번 해설 삽입 그림](images/kice-2021-06-sol-q03_01.png)\n\n\n$\\sin \\theta <0$,$\\cos \\theta <0$이므로\n\n$\\therefore ~ \\sin \\theta =-\\frac{12}{13}$,$\\cos \\theta =-\\frac{5}{13}$\n\n따라서$\\sin \\theta + \\cos \\theta =-\\frac{17}{13}$"
+    },
+    "images": [
+      {
+        "bin_item_id": "1",
+        "file_path": "images/kice-2021-06-sol-q03_01.png",
+        "width": 488,
+        "height": 630,
+        "caption": "3번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-04",
+    "meta": {
+      "id": "kice-2021-06-common-04",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 4번",
+      "track": "공통",
+      "question_no": 4,
+      "paper_question_no": 4,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "함수$f \\left( x \\right)$의 그래프가 그림과 같다.\n$\\lim _{x -> 0-} {f \\left( x \\right)} + \\lim _{x -> 2+} {f \\left( x \\right)}$의 값은?\n① $-2$\n② $-1$\n③ $0$\n④ $1$\n⑤ $2$",
+      "stem": "함수$f \\left( x \\right)$의 그래프가 그림과 같다.\n$\\lim _{x -> 0-} {f \\left( x \\right)} + \\lim _{x -> 2+} {f \\left( x \\right)}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $-2$",
+      "② $-1$",
+      "③ $0$",
+      "④ $1$",
+      "⑤ $2$"
+    ],
+    "answer": "①",
+    "solution": {
+      "text": "그래프에서$x -> 0-$일 때$f \\left( x \\right) -> -2$이므로$\\lim _{x -> 0-} {f \\left( x \\right)} = -2$\n\n$x -> 2+$일 때$f \\left( x \\right) -> 0$이므로$\\lim _{x -> 2+} {f \\left( x \\right)} =0$\n\n$\\therefore \\lim _{x -> 0-} {f \\left( x \\right)} + \\lim _{x -> 2+} {f \\left( x \\right)} = -2 + 0 = -2$"
+    },
+    "images": [
+      {
+        "bin_item_id": "2",
+        "file_path": "images/kice-2021-06-q04_01.png",
+        "width": 1018,
+        "height": 636,
+        "caption": "4번 문항 삽입 그림"
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-05",
+    "meta": {
+      "id": "kice-2021-06-common-05",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 5번",
+      "track": "공통",
+      "question_no": 5,
+      "paper_question_no": 5,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "다항함수$f \\left( x \\right)$에 대하여 함수$g \\left( x \\right)$를\n$g \\left( x \\right) = \\left( x ^{2} +3 \\right) f \\left( x \\right)$\n라 하자.$f \\left( 1 \\right) =2$,$f'\\left( 1 \\right) =1$일 때,$g'\\left( 1 \\right)$의 값은?\n① $6$\n② $7$\n③ $8$\n④ $9$\n⑤ $10$",
+      "stem": "다항함수$f \\left( x \\right)$에 대하여 함수$g \\left( x \\right)$를\n$g \\left( x \\right) = \\left( x ^{2} +3 \\right) f \\left( x \\right)$\n라 하자.$f \\left( 1 \\right) =2$,$f'\\left( 1 \\right) =1$일 때,$g'\\left( 1 \\right)$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $6$",
+      "② $7$",
+      "③ $8$",
+      "④ $9$",
+      "⑤ $10$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "$g(x)= \\left(x^{2}+3 \\right) f(x)$의 양변을 미분하면\n\n$g'(x)=2 x f(x)+ \\left(x^{2}+3 \\right) f'(x)$\n\n이므로\n\n$\\therefore ~g'(1)=2 f(1)+4 f'(1)=2 \\times 2+4 \\times 1=8$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-06",
+    "meta": {
+      "id": "kice-2021-06-common-06",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 6번",
+      "track": "공통",
+      "question_no": 6,
+      "paper_question_no": 6,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "곡선$y=3x^{2}-x$와 직선$y=5x$로 둘러싸인 부분의 넓이는?\n① $1$\n② $2$\n③ $3$\n④ $4$\n⑤ $5$",
+      "stem": "곡선$y=3x^{2}-x$와 직선$y=5x$로 둘러싸인 부분의 넓이는?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $1$",
+      "② $2$",
+      "③ $3$",
+      "④ $4$",
+      "⑤ $5$"
+    ],
+    "answer": "④",
+    "solution": {
+      "text": "곡선$y=3x^2 -x$와 직선$y=5x$의 교점을 구하면\n\n$3x^2 -x=5x$,$3x(x-2)=0$\n\n$\\therefore x=0$또는$2$\n\n즉 곡선$y=3x^2 -x$와 직선$y=5x$으로 둘러싸인 부분의 넓이$S$는\n\n$S =\\int _{ 0} ^{2 } {}\\left\\{5x-(3x^2 -x) \\right\\} dx$\n$=\\int _{ 0} ^{2 } {}\\left(6x-3x^2 \\right)dx$\n$= \\left[ 3x^2 -x^3 \\right]_0 ^2$\n$=12-8$\n$=4$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-07",
+    "meta": {
+      "id": "kice-2021-06-common-07",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 7번",
+      "track": "공통",
+      "question_no": 7,
+      "paper_question_no": 7,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "첫째항이$2$인 등차수열$\\left\\{a_{n} \\right\\}$의 첫째항부터 제$n$항까지의 합을$S _{n}$이라 하자.\n$a_{6}=2 \\left(S _{3}-S _{2} \\right)$\n일 때,$S _{10}$의 값은?\n① $100$\n② $110$\n③ $120$\n④ $130$\n⑤ $140$",
+      "stem": "첫째항이$2$인 등차수열$\\left\\{a_{n} \\right\\}$의 첫째항부터 제$n$항까지의 합을$S _{n}$이라 하자.\n$a_{6}=2 \\left(S _{3}-S _{2} \\right)$\n일 때,$S _{10}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $100$",
+      "② $110$",
+      "③ $120$",
+      "④ $130$",
+      "⑤ $140$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "$a_{6}=2 \\left(S_{3}-S_{2} \\right) =2 a_{3}$\n\n$2+5 d=2(2+2 d)$\n\n$2+5 d=4+4 d$\n\n$\\therefore ~ d=2$\n\n$S_{10}=\\frac{10(2 \\times 2+9 \\times 2)}{2}=110$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-08",
+    "meta": {
+      "id": "kice-2021-06-common-08",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 8번",
+      "track": "공통",
+      "question_no": 8,
+      "paper_question_no": 8,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "함수\n$f \\left(x \\right)= {\\begin{cases} -2x+6& \\left( x<a \\right)\\\\ 2x-a& \\left( x \\ge a \\right) \\end{cases}}$\n에 대하여 함수$\\left\\{ f \\left(x \\right) \\right\\} ^{2}$이 실수 전체의 집합에서 연속이 되도록 하는 모든 상수$a$의 값의 합은?\n① $2$\n② $4$\n③ $6$\n④ $8$\n⑤ $10$",
+      "stem": "함수\n$f \\left(x \\right)= {\\begin{cases} -2x+6& \\left( x<a \\right)\\\\ 2x-a& \\left( x \\ge a \\right) \\end{cases}}$\n에 대하여 함수$\\left\\{ f \\left(x \\right) \\right\\} ^{2}$이 실수 전체의 집합에서 연속이 되도록 하는 모든 상수$a$의 값의 합은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $2$",
+      "② $4$",
+      "③ $6$",
+      "④ $8$",
+      "⑤ $10$"
+    ],
+    "answer": "④",
+    "solution": {
+      "text": "실수 전체의 집합에서 연속이 되려면$\\lim _{x -> a-} {} \\left\\{ f \\left(x \\right) \\right\\} ^{2} = \\lim _{x -> a+} {} \\left\\{ f \\left(x \\right) \\right\\} ^{2}$이어야 하고\n\n(ⅰ)$\\lim _{x -> a-} {} \\left\\{ f \\left(x \\right) \\right\\} ^{2} = \\left(-2 \\alpha +6 \\right) ^{2} =4a ^{2} -24a+36$\n\n(ⅱ)$\\lim _{x -> a+} {} \\left\\{ f \\left(x \\right) \\right\\} ^{2} =a=a ^{2}$\n\n$4a ^{2} -24a+36=a ^{2}$에서\n\n$a=2$,$6$\n\n따라서 모든 상수$a$의 값의 합은$8$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-09",
+    "meta": {
+      "id": "kice-2021-06-common-09",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 9번",
+      "track": "공통",
+      "question_no": 9,
+      "paper_question_no": 9,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "수열$\\left\\{ a _{n} \\right\\}$이 모든 자연수$n$에 대하여\n$a _{n+1} = {\\begin{cases} ~\\frac{1}{a _{n}}& \\left( n이 ~ 홀수인 ~ 경우 \\right)\\\\ ~8a _{n}& \\left( n이 ~ 짝수인 ~ 경우 \\right) \\end{cases}}$\n이고,$a _{12} = \\frac{1}{2}$일 때,$a _{1} +a _{4}$의 값은?\n① $\\frac{3}{4}$\n② $\\frac{9}{4}$\n③ $\\frac{5}{2}$\n④ $\\frac{17}{4}$\n⑤ $\\frac{9}{2}$",
+      "stem": "수열$\\left\\{ a _{n} \\right\\}$이 모든 자연수$n$에 대하여\n$a _{n+1} = {\\begin{cases} ~\\frac{1}{a _{n}}& \\left( n이 ~ 홀수인 ~ 경우 \\right)\\\\ ~8a _{n}& \\left( n이 ~ 짝수인 ~ 경우 \\right) \\end{cases}}$\n이고,$a _{12} = \\frac{1}{2}$일 때,$a _{1} +a _{4}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{3}{4}$",
+      "② $\\frac{9}{4}$",
+      "③ $\\frac{5}{2}$",
+      "④ $\\frac{17}{4}$",
+      "⑤ $\\frac{9}{2}$"
+    ],
+    "answer": "⑤",
+    "solution": {
+      "text": "$a_{2}=\\frac{1}{a_{1}}$\n\n$a_{3}=8 a_{2}=\\frac{8}{a_{1}}$\n\n$a_{4}=\\frac{1}{a_{3}}=\\frac{a_{1}}{8}$,\n\n$a_{5}=8 a_{4}=a_{1}$,\n\n$\\cdots$\n\n따라서$a_{1}=a_{5}=a_{9}= \\cdots$\n\n$a_{2}=a_{6}=a_{10}= \\cdots$\n\n$a_{3}=a_{7}=a_{11}= \\cdots$\n\n$a_{4}=a_{8}=a_{12}= \\cdots$\n\n따라서 수열$\\left\\{ a_{n} \\right\\}$은$a_{1}$,$a_{2}$,$a_{3}$,$a_{4}$가 반복되는 형태의 수열이다.\n\n$a_{12}=a_{4}=\\frac{a_{1}}{8}=\\frac{1}{2}$\n\n$a_{1}=4$,$a_{4}=\\frac{1}{2}$\n\n$a_{1}+a_{4}=\\frac{9}{2}$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-10",
+    "meta": {
+      "id": "kice-2021-06-common-10",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 10번",
+      "track": "공통",
+      "question_no": 10,
+      "paper_question_no": 10,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$n \\ge 2$인 자연수$n$에 대하여 두 곡선\n$y=\\log _{n} x$,$y=-\\log _{n} \\left( x+3 \\right) +1$\n이 만나는 점의$x$좌표가$1$보다 크고$2$보다 작도록 하는 모든$n$의 값의 합은?\n① $30$\n② $35$\n③ $40$\n④ $45$\n⑤ $50$",
+      "stem": "$n \\ge 2$인 자연수$n$에 대하여 두 곡선\n$y=\\log _{n} x$,$y=-\\log _{n} \\left( x+3 \\right) +1$\n이 만나는 점의$x$좌표가$1$보다 크고$2$보다 작도록 하는 모든$n$의 값의 합은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $30$",
+      "② $35$",
+      "③ $40$",
+      "④ $45$",
+      "⑤ $50$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "$x$값의 범위는 진수 조건에 의하여$x>0$,$x>-3$의 공통범위$x>0$이다.\n\n$y= \\log _{n} x$,$y=- \\log _{n}(x+3)+1$를 연립하면\n\n$\\log _{n} x=- \\log _{n}(x+3)+1$\n\n$\\log _{n} x+ \\log _{n}(x+3)=1$\n\n$\\log _{n} x(x+3)=1$\n\n$x(x+3)=n$\n\n$f(x)=x(x+3)(x>0)$과$y=n$의 교점의$x$좌표가$1$보다 크고$2$보다 작으면 되므로\n\n\n![10번 해설 삽입 그림](images/kice-2021-06-sol-q10_01.png)\n\n\n$f(1)=4$,$f(2)=10$\n\n$4<n<10$\n\n$n=5$,$6$,$7$,$8$,$9$\n\n따라서,$n$의 값의 합은$5+6+7+8+9=35$"
+    },
+    "images": [
+      {
+        "bin_item_id": "3",
+        "file_path": "images/kice-2021-06-sol-q10_01.png",
+        "width": 405,
+        "height": 532,
+        "caption": "10번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-11",
+    "meta": {
+      "id": "kice-2021-06-common-11",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 11번",
+      "track": "공통",
+      "question_no": 11,
+      "paper_question_no": 11,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "닫힌구간$\\left[0, 1 \\right]$에서 연속인 함수$f \\left(x \\right)$가\n$f \\left(0 \\right)=0$,$f \\left(1 \\right)=1$,$\\int _{0}^{1}f \\left(x \\right) dx=\\frac{1}{6}$\n을 만족시킨다. 실수 전체의 집합에서 정의된 함수$g \\left(x \\right)$가 다음 조건을 만족시킬 때,$\\int _{-3}^{2}g \\left(x \\right) dx$의 값은?\n(가)$g \\left( x \\right) = {\\begin{cases} -f \\left( x+1 \\right) +1& \\left( -1<x<0 \\right)\\\\ f \\left( x \\right)& \\left( 0 \\le x \\le 1 \\right) \\end{cases}}$\n(나) 모든 실수$x$에 대하여$g \\left( x+2 \\right) =g \\left( x \\right)$이다.\n① $\\frac{5}{2}$\n② $\\frac{17}{6}$\n③ $\\frac{19}{6}$\n④ $\\frac{7}{2}$\n⑤ $\\frac{23}{6}$",
+      "stem": "닫힌구간$\\left[0, 1 \\right]$에서 연속인 함수$f \\left(x \\right)$가\n$f \\left(0 \\right)=0$,$f \\left(1 \\right)=1$,$\\int _{0}^{1}f \\left(x \\right) dx=\\frac{1}{6}$\n을 만족시킨다. 실수 전체의 집합에서 정의된 함수$g \\left(x \\right)$가 다음 조건을 만족시킬 때,$\\int _{-3}^{2}g \\left(x \\right) dx$의 값은?",
+      "condition_box": "(가)$g \\left( x \\right) = {\\begin{cases} -f \\left( x+1 \\right) +1& \\left( -1<x<0 \\right)\\\\ f \\left( x \\right)& \\left( 0 \\le x \\le 1 \\right) \\end{cases}}$\n(나) 모든 실수$x$에 대하여$g \\left( x+2 \\right) =g \\left( x \\right)$이다.",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{5}{2}$",
+      "② $\\frac{17}{6}$",
+      "③ $\\frac{19}{6}$",
+      "④ $\\frac{7}{2}$",
+      "⑤ $\\frac{23}{6}$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "함수$g(x)$는 구간$(-1, 1]$에 대해 정의되어 있고, 조건 (나)에서 주기가$2$인 함수이므로 연속성을 먼저 판단하자.$x=0$에서의 연속성을 판단하면\n\n$\\lim _{x \\to 0-} {} g(x)=-f(1)+1=0$\n\n$\\lim _{x \\to 0+} g(x)=g(0)=f(0)=0$\n\n마찬가지로$x=-1$에서의 연속성을 판단하면\n\n$\\lim _{x \\to -1-} g(x)= \\lim _{x \\to 1-} g(x)=f(1)=1$\n\n$\\lim _{x \\to -1+} g(x)=-f(0)+1=1$\n\n따라서$g(x)$는$x=0$,$x=-1$에서 연속이므로 모든 실수에서 연속임을 알 수 있다.\n\n구하는$\\int _{-3}^{2} g(x) d x$는 주기가$2$인 성질에 따라 구간을 나누면\n\n$\\int _{-3}^{2} g(x) d x=3 \\int _{-1}^{0} g(x) d x+2 \\int _{0}^{1} g(x) d x \\cdots\\cdots$㉠\n\n임을 알 수 있다.\n\n$\\int _{-1}^{0} g(x) = \\int _{-1}^{0} \\left\\{ -f(x+1)+1 \\right\\} d x$\n$=- \\int _{-1}^{0} f(x+1) d x+ \\int _{-1}^{0} 1 d x$\n$=- \\int _{0}^{1} f(x) d x+1=\\frac{5}{6}$\n\n$\\int _{0}^{1} g(x) = \\int _{0}^{1} f(x) d x=\\frac{1}{6}$\n\n그러므로 이 값을 ㉠에 대입하면\n\n$\\int _{-3}^{2} g(x) d x=3 \\times \\frac{5}{6}+2 \\times \\frac{1}{6}=\\frac{17}{6}$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-12",
+    "meta": {
+      "id": "kice-2021-06-common-12",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 12번",
+      "track": "공통",
+      "question_no": 12,
+      "paper_question_no": 12,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "그림과 같이${ \\overline{\\mathrm{AB}}}=4$,${ \\overline{\\mathrm{AC}}}=5$이고$\\cos \\left( \\angle {\\mathrm{BAC}} \\right)=\\frac{1}{8}$인 삼각형${\\mathrm{ABC}}$가 있다. 선분${\\mathrm{AC}}$위의 점${\\mathrm{D}}$와 선분${\\mathrm{BC}}$위의 점${\\mathrm{E}}$에 대하여\n$\\angle {\\mathrm{BAC}}= \\angle {\\mathrm{BDA}}= \\angle {\\mathrm{BED}}$\n일 때, 선분${\\mathrm{DE}}$의 길이는?\n① $\\frac{7}{3}$\n② $\\frac{5}{2}$\n③ $\\frac{8}{3}$\n④ $\\frac{17}{6}$\n⑤ $3$",
+      "stem": "그림과 같이${ \\overline{\\mathrm{AB}}}=4$,${ \\overline{\\mathrm{AC}}}=5$이고$\\cos \\left( \\angle {\\mathrm{BAC}} \\right)=\\frac{1}{8}$인 삼각형${\\mathrm{ABC}}$가 있다. 선분${\\mathrm{AC}}$위의 점${\\mathrm{D}}$와 선분${\\mathrm{BC}}$위의 점${\\mathrm{E}}$에 대하여\n$\\angle {\\mathrm{BAC}}= \\angle {\\mathrm{BDA}}= \\angle {\\mathrm{BED}}$\n일 때, 선분${\\mathrm{DE}}$의 길이는?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{7}{3}$",
+      "② $\\frac{5}{2}$",
+      "③ $\\frac{8}{3}$",
+      "④ $\\frac{17}{6}$",
+      "⑤ $3$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "![12번 해설 삽입 그림](images/kice-2021-06-sol-q12_01.png)\n\n\n$\\triangle {\\mathrm{ABC}}$에서 코사인법칙에 의해\n\n$\\overline{{\\mathrm{BC}} } ^{2} = \\overline{{\\mathrm{AB}} } ^{2}+ \\overline{{\\mathrm{CA}} } ^{2}-2 \\times \\overline{{\\mathrm{AB}} } \\times \\overline{{\\mathrm{CA}} } \\times \\cos ( \\angle {\\mathrm{BAC}} )$\n$=4^{2}+5^{2}-2 \\times 4 \\times 5 \\times \\frac{1}{8}$\n$=36$\n\n$\\therefore ~ \\overline{{\\mathrm{BC}} }=6$\n\n$\\triangle {\\mathrm{ABD}}$는 이등변삼각형이므로$\\overline{{\\mathrm{BD}} }=4$\n\n코사인법칙에 의해\n\n$\\overline{{\\mathrm{DB}} } ^{2} = \\overline{{\\mathrm{AB}} } ^{2}+ \\overline{{\\mathrm{AD}} } ^{2}-2 \\times \\overline{{\\mathrm{AB}} } \\times \\overline{{\\mathrm{AD}} } \\times \\cos ( \\angle {\\mathrm{BAC}} )$\n\n$4^{2}=4^{2}+ \\overline{{\\mathrm{AD}} }^{2}-2 \\times 4 \\times \\overline{{\\mathrm{AD}} } \\times \\frac{1}{8}$\n\n정리하여 방정식을 풀면$\\overline{{\\mathrm{AD}} }=1$,$\\overline{{\\mathrm{CD}} }=4$\n\n삼각형${\\mathrm{BCD}}$는 이등변 삼각형이므로\n\n점${\\mathrm{D}}$에서 선분${\\mathrm{BC}}$에 내린 수선의 발을${\\mathrm{H}}$라 하면 직각삼각형${\\mathrm{DBH}}$에서\n\n$\\overline{{\\mathrm{BH}} }=3$,$\\overline{{\\mathrm{DH}} }= \\sqrt{7}$\n\n$\\sin ( \\angle {\\mathrm{DEH}} )=\\frac{3 \\sqrt{7}}{8}=\\frac{\\overline{{\\mathrm{DH}} }}{\\overline{{\\mathrm{DE}} }}=\\frac{\\sqrt{7}}{\\overline{{\\mathrm{DE}} }}$\n\n$\\therefore ~ {\\mathrm{\\overline{DE}}} =\\frac{8}{3}$"
+    },
+    "images": [
+      {
+        "bin_item_id": "4",
+        "file_path": "images/kice-2021-06-q12_01.png",
+        "width": 444,
+        "height": 283,
+        "caption": "12번 문항 삽입 그림"
+      },
+      {
+        "bin_item_id": "5",
+        "file_path": "images/kice-2021-06-sol-q12_01.png",
+        "width": 798,
+        "height": 508,
+        "caption": "12번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": true,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-13",
+    "meta": {
+      "id": "kice-2021-06-common-13",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 13번",
+      "track": "공통",
+      "question_no": 13,
+      "paper_question_no": 13,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "실수 전체의 집합에서 정의된 함수$f \\left( x \\right)$가 구간$(0 , 1]$에서\n$f \\left( x \\right) = {\\begin{cases} 3 &\\left( 0<x<1 \\right)\\\\ 1&&\\left( x=1 \\right) \\end{cases}}$\n이고, 모든 실수$x$에 대하여$f \\left( x+1 \\right) =f \\left( x \\right)$를 만족시킨다.\n$\\sum _{k=1} ^{20} \\frac{k \\times f \\left( \\sqrt{k} \\right)}{3}$의 값은?\n① $150$\n② $160$\n③ $170$\n④ $180$\n⑤ $190$",
+      "stem": "실수 전체의 집합에서 정의된 함수$f \\left( x \\right)$가 구간$(0 , 1]$에서\n$f \\left( x \\right) = {\\begin{cases} 3 &\\left( 0<x<1 \\right)\\\\ 1&&\\left( x=1 \\right) \\end{cases}}$\n이고, 모든 실수$x$에 대하여$f \\left( x+1 \\right) =f \\left( x \\right)$를 만족시킨다.\n$\\sum _{k=1} ^{20} \\frac{k \\times f \\left( \\sqrt{k} \\right)}{3}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $150$",
+      "② $160$",
+      "③ $170$",
+      "④ $180$",
+      "⑤ $190$"
+    ],
+    "answer": "⑤",
+    "solution": {
+      "text": "$k=1$일 때,$f( \\sqrt{k})=1$\n\n$k=2$,$3$일 때,$f( \\sqrt{k})=3$\n\n$k=4$일 때,$f( \\sqrt{k})=1$\n\n$k=5$,$6$,$7$,$8$일 때,$f( \\sqrt{k})=3$\n\n$k=9$일 때,$f( \\sqrt{k})=1$\n\n$k=10$,$11$,$12$,$13$,$14$,$15$일 때,$f( \\sqrt{k})=3$\n\n$k=16$일 때,$f( \\sqrt{k})=1$\n\n$k=17$,$18$,$19$,$20$일 때,$f( \\sqrt{k})=3$\n\n$\\sum _{k=1}^{20} \\frac{k \\times f( \\sqrt{k})}{3}=\\frac{1}{3} \\sum _{k=1}^{20} \\left\\{ k \\times f( \\sqrt{k}) \\right\\}$\n\n$=\\frac{1}{3} \\left\\{ 1 \\times 1+3 \\times (2+3)+4 \\times 1+3 \\times (5+6+7+8)+ \\cdots \\right\\}$\n\n$=\\frac{1+4+9+16}{3}+2+3+5+6+7+8+10+ \\cdots +20$\n\n$=\\sum _k=1^20 k-20$\n\n$=\\frac{20 \\times 21}{2} -20=190$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-14",
+    "meta": {
+      "id": "kice-2021-06-common-14",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 14번",
+      "track": "공통",
+      "question_no": 14,
+      "paper_question_no": 14,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "두 양수$p , q$와 함수$f(x)=x ^{3} -3x ^{2} -9x-12$에 대하여 실수 전체의 집합에서 연속인 함수$g(x)$가 다음 조건을 만족시킬 때,$p+q$의 값은?\n(가) 모든 실수$x$에 대하여$xg(x)= \\left| xf(x-p)+qx \\right|$이다.\n(나) 함수$g(x)$가$x=a$에서 미분가능하지 않은 실수$a$의 개수는$1$이다.\n① $6$\n② $7$\n③ $8$\n④ $9$\n⑤ $10$",
+      "stem": "두 양수$p , q$와 함수$f(x)=x ^{3} -3x ^{2} -9x-12$에 대하여 실수 전체의 집합에서 연속인 함수$g(x)$가 다음 조건을 만족시킬 때,$p+q$의 값은?",
+      "condition_box": "(가) 모든 실수$x$에 대하여$xg(x)= \\left| xf(x-p)+qx \\right|$이다.\n(나) 함수$g(x)$가$x=a$에서 미분가능하지 않은 실수$a$의 개수는$1$이다.",
+      "question_text": ""
+    },
+    "choices": [
+      "① $6$",
+      "② $7$",
+      "③ $8$",
+      "④ $9$",
+      "⑤ $10$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "(가) 조건에 의해$x g(x)=|x f(x-p)+q x|$이므로$g(x)=\\frac{|x||f(x-p)+q|}{x}(x \\ne 0)$이고\n\n$g(x)$는$x=0$에서도 연속이여야 하므로\n\n$\\lim _{x \\to 0+} g(x)= \\lim _{x \\to 0-} g(x)=g(0)$\n\n$\\lim _{x \\to 0+} g(x)= \\lim _{x \\to 0+}|f(x-p)+q|=|f(-p)+q|$\n\n$\\lim _{x \\to 0-} g(x)= \\lim _{x \\to 0-}|f(x-p)+q|=-|f(-p)+q|$에서\n\n$f(-p)+q=0$\n\n$\\therefore ~f(-p)=-q$\n\n이므로$g(0)=0$으로$g(x)$는 원점을 지난다.\n\n따라서\n\n$g(x)=\\begin{cases} \\frac{|x||f(x-p)+q|}{x} & (x \\ne 0) \\\\ g(0) & (x=0) \\end{cases}$\n\n이 때\n\n$f(x) =x^{3}-3 x^{2}-9 x-12$\n\n$f'(x) =3 x^{2}-6 x-9 =3(x+1)(x-3)$\n\n\n| $x$ |  | $-1$ |  | $3$ |  |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $f'(x)$ | $+$ | $0$ | $-$ | $0$ | $+$ |\n| $f(x)$ | $\\nearrow$ | $-7$ | $\\searrow$ | $-39$ | $\\nearrow$ |\n\n\n이므로 함수$f(x)$의 그래프는 다음과 같다.\n\n\n![14번 해설 삽입 그림](images/kice-2021-06-sol-q14_01.png)\n\n\n(ⅰ)$x>0$이라면\n$g(x)=|f(x-p)+q|$라고 둘 수 있고, 만약 평행이동하지 않은 그래프를 그려보면 다음과 같다.\n\n\n![14번 해설 삽입 그림](images/kice-2021-06-sol-q14_02.png)\n\n\n(ⅱ)$x<0$이라면$g(x)=-|f(x-p)+q|$라고 둘 수 있고, 평행이동하지 않은 그래프를 그려보면 다음과 같다.\n\n\n![14번 해설 삽입 그림](images/kice-2021-06-sol-q14_03.png)\n\n\n따라서 평행이동전의$g(x)$의 그래프는 다음과 같고 현재 미분 불가능한 점은$2$개가 된다.\n\n\n![14번 해설 삽입 그림](images/kice-2021-06-sol-q14_04.png)\n\n\n$f(x-p)+q$는$f(x)$의 그래프를$x$축의 방향으로$p$,$y$축의 방향으로$q$만큼 평행이동한 그래프이다.\n\n따라서$g(x)$의 그래프에서 미분불가능한 점이$1$개가 되기 위해선$f(x)$의 극점이 원점에 올 경우이며, 극점인$(-1, -7)$이 원점으로 오기 위해선$p=1$,$q=7$이 되어야하고 이 때$g(x)$의 그래프는 다음과 같으므로 주어진 조건에 부합한다.\n\n\n![14번 해설 삽입 그림](images/kice-2021-06-sol-q14_05.png)\n\n\n다른 극점인$(3, -39)$의 경우엔$p=-3$이 되어$p$가 양수라는 조건에 위배되므로 답이 될 수 없다.\n\n$\\therefore ~p+q=1+7=8$\n\n[다른 풀이]\n\n조건 (가)에서$g(x)=\\begin{cases} \\frac{|x||f(x-p)+q|}{x} & (x \\ne 0) \\\\ g(0) & (x=0) \\end{cases}$\n\n실수 전체의 집합에서 함수$g(x)$가 연속이므로$\\lim _{x \\to 0+} g(x)= \\lim _{x \\to 0-} g(x)=g(0)$이어야 한다.\n\n$\\lim _{x \\to 0+} g(x)= \\lim _{x \\to 0+}|f(x-p)+q|=|f(-p)+q|$,\n\n$\\lim _{x \\to 0-} g(x)= \\lim _{x \\to 0-}|f(x-p)+q|=-|f(-p)+q|$이므로\n\n$f(-p)+q=0$\n\n$\\therefore ~f(-p)=-q$\n\n한편$f(x)=x^{3}-3 x^{2}-9 x-12$에서\n\n$f'(x)=3 x^{2}-6 x-9=3(x+1)(x-3)$이므로\n\n$f'(x)=0$에서$x=-1$,$3$\n\n이 때$f(-1)=-7$,$f(3)=-39$이므로 함수$y=f(x)$의 그래프는 다음과 같다.\n\n\n![14번 해설 삽입 그림](images/kice-2021-06-sol-q14_06.png)\n\n\n함수$y=f(x)$의 그래프를$x$축의 방향으로$p(>0)$만큼,$y$축의 방향으로$q(>0)$만큼 평행이동하였을 때, 함수$g(x)$가$g(0)=0$이고 미분가능하지 않은 점의 개수가$1$이려면, 극대점 또는 극소점에서$x$축에 접해야 한다.\n\n\n![14번 해설 삽입 그림](images/kice-2021-06-sol-q14_07.png)\n\n\n따라서$p=1$,$q=7$이다.\n\n$\\therefore ~p+q=1+7=8$"
+    },
+    "images": [
+      {
+        "bin_item_id": "6",
+        "file_path": "images/kice-2021-06-sol-q14_01.png",
+        "width": 554,
+        "height": 490,
+        "caption": "14번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "7",
+        "file_path": "images/kice-2021-06-sol-q14_02.png",
+        "width": 655,
+        "height": 655,
+        "caption": "14번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "8",
+        "file_path": "images/kice-2021-06-sol-q14_03.png",
+        "width": 592,
+        "height": 537,
+        "caption": "14번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "9",
+        "file_path": "images/kice-2021-06-sol-q14_04.png",
+        "width": 559,
+        "height": 706,
+        "caption": "14번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "10",
+        "file_path": "images/kice-2021-06-sol-q14_05.png",
+        "width": 600,
+        "height": 531,
+        "caption": "14번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "11",
+        "file_path": "images/kice-2021-06-sol-q14_06.png",
+        "width": 418,
+        "height": 472,
+        "caption": "14번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "12",
+        "file_path": "images/kice-2021-06-sol-q14_07.png",
+        "width": 493,
+        "height": 450,
+        "caption": "14번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-15",
+    "meta": {
+      "id": "kice-2021-06-common-15",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 15번",
+      "track": "공통",
+      "question_no": 15,
+      "paper_question_no": 15,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$-1 \\le t \\le 1$인 실수$t$에 대하여$x$에 대한 방정식\n$\\left( \\sin \\frac{\\pi x}{2}-t \\right) \\left( \\cos \\frac{\\pi x}{2}-t \\right)=0$\n의 실근 중에서 집합$\\left\\{ x | 0 \\le x < 4 \\right\\}$에 속하는 가장 작은 값을$\\alpha \\left( t \\right)$, 가장 큰 값을$\\beta \\left( t \\right)$라 하자. <보기>에서 옳은 것만을 있는 대로 고른 것은?\n<보 기>\nㄱ.$-1 \\le t < 0$인 모든 실수$t$에 대하여$\\alpha \\left( t \\right)+ \\beta \\left( t \\right) =5$이다.\nㄴ.$\\left\\{ t | \\beta \\left( t \\right)- \\alpha \\left( t \\right)=\\beta \\left( 0 \\right)- \\alpha \\left( 0 \\right)  = \\left\\{ t \\left| 0 \\le t \\le \\frac{\\sqrt{2}}{2} \\right\\}\\right.\\right.$\nㄷ.$\\alpha \\left( t_1 \\right)= \\alpha \\left( t_2 \\right)$인 두 실수$t_1$,$t_2$에 대하여$t_2 -t_1 = \\frac{1}{2}$이면$t_1 \\times t_2 = \\frac{1}{3}$이다.\n① ㄱ\n② ㄱ, ㄴ\n③ ㄱ, ㄷ\n④ ㄴ, ㄷ\n⑤ ㄱ, ㄴ, ㄷ",
+      "stem": "$-1 \\le t \\le 1$인 실수$t$에 대하여$x$에 대한 방정식\n$\\left( \\sin \\frac{\\pi x}{2}-t \\right) \\left( \\cos \\frac{\\pi x}{2}-t \\right)=0$\n의 실근 중에서 집합$\\left\\{ x | 0 \\le x < 4 \\right\\}$에 속하는 가장 작은 값을$\\alpha \\left( t \\right)$, 가장 큰 값을$\\beta \\left( t \\right)$라 하자. <보기>에서 옳은 것만을 있는 대로 고른 것은?",
+      "condition_box": "<보 기>\nㄱ.$-1 \\le t < 0$인 모든 실수$t$에 대하여$\\alpha \\left( t \\right)+ \\beta \\left( t \\right) =5$이다.\nㄴ.$\\left\\{ t | \\beta \\left( t \\right)- \\alpha \\left( t \\right)=\\beta \\left( 0 \\right)- \\alpha \\left( 0 \\right)  = \\left\\{ t \\left| 0 \\le t \\le \\frac{\\sqrt{2}}{2} \\right\\}\\right.\\right.$\nㄷ.$\\alpha \\left( t_1 \\right)= \\alpha \\left( t_2 \\right)$인 두 실수$t_1$,$t_2$에 대하여$t_2 -t_1 = \\frac{1}{2}$이면$t_1 \\times t_2 = \\frac{1}{3}$이다.",
+      "question_text": ""
+    },
+    "choices": [
+      "① ㄱ",
+      "② ㄱ, ㄴ",
+      "③ ㄱ, ㄷ",
+      "④ ㄴ, ㄷ",
+      "⑤ ㄱ, ㄴ, ㄷ"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "![15번 해설 삽입 그림](images/kice-2021-06-sol-q15_01.png)\n\n\nㄱ.$-1 \\le t<0$인 모든 실수$t$에 대하여$\\alpha (t)$와$\\beta (t)$의 위치는 아래 그림과 같다.\n주어진 \n$t$의 범위에서 점$(t, \\alpha (t))$는 곡선$y= \\sin \\frac{\\pi x}{2}$위에 있고 점$(t, \\beta (t))$는 곡선$y= \\cos \\frac{\\pi x}{2}$에 있다.이때, \n$\\alpha (t)$와$\\beta (t)$는 직선$x=\\frac{5}{2}$에 대해 대칭이므로$\\alpha (t)+ \\beta (t)=5$이다.\n\n\n![15번 해설 삽입 그림](images/kice-2021-06-sol-q15_02.png)\n\n\nㄴ.$t=0$일 때,$\\alpha (0)=0$,$\\beta (0)=3$이다.\n이때, \n$t>\\frac{\\sqrt{2}}{2}$일 때는$\\beta (t)- \\alpha (t)>3$이므로$\\beta (t)- \\alpha (t)=3$을 만족하는$t$의 범위는$0 \\le t \\le \\frac{\\sqrt{2}}{2}$이다. (참)\n\nㄷ.$\\alpha \\left(t_{1} \\right)= \\alpha \\left(t_{2} \\right)=k$라 하면,$t_{1}$과$t_{2}$는$\\sin \\frac{k \\pi }{2}$또는$\\cos \\frac{k \\pi }{2}$이다.이때, \n$\\sin \\frac{k \\pi }{2}=t_{1}$,$\\cos \\frac{k \\pi }{2}=t_{2}$라 하면,\n$t_{2}-t_{1}= \\cos \\frac{k \\pi }{2}- \\sin \\frac{k \\pi }{2}=\\frac{1}{2}$이고, 양변을 제곱하면 \n\n$\\left\\{ \\cos \\frac{k \\pi }{2} \\right\\} ^{2}-2 \\cos \\frac{k \\pi }{2} \\sin \\frac{k \\pi }{2}+ \\left\\{ \\sin \\frac{k \\pi }{2} \\right\\} ^{2}=\\frac{1}{4}$\n$\\cos \\frac{k \\pi }{2} \\sin \\frac{k \\pi }{2}=\\frac{3}{8}=t_{2} \\times t_{1}$\n$t_{1} \\times t_{2}=\\frac{3}{8}$이다. (거짓)\n\n따라서 보기에서 옳은 것은 ㄱ, ㄴ이다.\n\n[다른 풀이]\n\n$\\left( \\sin \\frac{\\pi x}{2}-t \\right) \\left( \\cos \\frac{\\pi x}{2}-t \\right)=0$에서\n\n$\\sin \\frac{\\pi x}{2}=t$또는$\\cos \\frac{\\pi x}{2}=t$인 실근 중 가장 작은 값이$\\alpha (t)$, 가장 큰 값이$\\beta (t)$이다.\n\n(단,$0 \\le x<4$이므로$0 \\le \\frac{\\pi x}{2}<2 \\pi$이다.)\n\n이를$t$값의 범위에 따라 그림을 그리면 아래와 같다.\n\n\n![15번 해설 삽입 그림](images/kice-2021-06-sol-q15_03.png)\n\n\nㄱ.$-1 \\le t<0$인 경우\n\n$\\cos \\frac{\\pi \\alpha (t)}{2}=t($단,$1< \\alpha (t) \\le 2)$\n$\\sin \\frac{\\pi \\beta (t)}{2}=t($단,$3 \\le \\beta (t)<4)$\n$\\alpha (t)$와$\\beta (t)$는$x=\\frac{5}{2}$에 대해여 대칭이므로\n$\\frac{\\alpha (t)+ \\beta (t)}{2}=\\frac{5}{2}$이고$\\alpha (t)+ \\beta (t)=5$이다. (참)\n\n\n![15번 해설 삽입 그림](images/kice-2021-06-sol-q15_04.png)\n\n\nㄴ.$0 \\le t \\le \\frac{\\sqrt{2}}{2}$인 경우\n\n$\\sin \\frac{\\pi \\alpha (t)}{2}=t$(단,$\\left.0 \\le \\alpha (t) \\le \\frac{1}{2} \\right)$\n$\\cos \\frac{\\pi \\beta (t)}{2}=t($단,$3 \\le \\beta (t)<4)$\n$t=0$일 때,\n$\\alpha (0)=0$,$\\beta (0)=3$이므로$\\beta (0)- \\alpha (0)=3$이다.또한, \n$0 \\le t \\le \\frac{\\sqrt{2}}{2}$인 모든$t$에 대하여$\\beta (t)- \\alpha (t)=3$이다. (참)\n\n\n![15번 해설 삽입 그림](images/kice-2021-06-sol-q15_05.png)\n\n\nㄷ.$\\sqrt{2} \\le t \\le 1$인 경우\n\n$\\cos \\frac{\\pi \\alpha (t)}{2}=t$(단,$0 \\le \\alpha (t)<\\frac{1}{2} )$\n$\\cos \\frac{\\pi \\beta (t)}{2}=t($단,$3 \\le \\beta (t)<4)$\n$\\alpha \\left(t_{1} \\right)= \\alpha \\left(t_{2} \\right)$이므로$\\frac{\\pi \\alpha \\left(t_{1} \\right)}{2}=\\frac{\\pi \\alpha \\left(t_{2} \\right)}{2}= \\theta$라 두면,\n$t_{2}-t_{1}=\\frac{1}{2}$이므로$t_{2}>t_{1}$이고 ㄴ, ㄷ에서 \n$0 \\le \\alpha (t)<\\frac{1}{2}$이므로 서로 같은 실근이 존재할 수 있다.\n$t_{2}$는 ㄷ의 그래프에서\n$\\cos \\frac{\\pi \\alpha \\left(t_{2} \\right)}{2}= \\cos \\theta =t_{2}$(단,$\\frac{\\sqrt{2}}{2} \\le t_{2} \\le 1$)이다.\n$t_{1}$은 ㄴ의 그래프에서\n$\\sin \\frac{\\pi \\alpha \\left(t_{1} \\right)}{2}= \\sin \\theta =t_{1}$(단,$0 \\le t_{1} \\le \\frac{\\sqrt{2}}{2})$이다.따라서, \n$t_{2}-t_{1}= \\cos \\theta - \\sin \\theta =\\frac{1}{2}$이고\n$\\cos ^{2} \\theta -2 \\sin \\theta \\cos \\theta + \\sin ^{2} \\theta =\\frac{1}{4}$\n$\\sin \\theta \\cos \\theta =\\frac{3}{8}$이므로$t_{1} \\times t_{2}=\\frac{3}{8}$이다. (거짓)"
+    },
+    "images": [
+      {
+        "bin_item_id": "16",
+        "file_path": "images/kice-2021-06-sol-q15_01.png",
+        "width": 761,
+        "height": 467,
+        "caption": "15번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "17",
+        "file_path": "images/kice-2021-06-sol-q15_02.png",
+        "width": 811,
+        "height": 458,
+        "caption": "15번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "18",
+        "file_path": "images/kice-2021-06-sol-q15_03.png",
+        "width": 931,
+        "height": 418,
+        "caption": "15번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "19",
+        "file_path": "images/kice-2021-06-sol-q15_04.png",
+        "width": 961,
+        "height": 417,
+        "caption": "15번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "15",
+        "file_path": "images/kice-2021-06-sol-q15_05.png",
+        "width": 943,
+        "height": 410,
+        "caption": "15번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-16",
+    "meta": {
+      "id": "kice-2021-06-common-16",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 16번",
+      "track": "공통",
+      "question_no": 16,
+      "paper_question_no": 16,
+      "score": 3,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$\\log _{4} \\frac{2}{3} + \\log _{4} 24$의 값을 구하시오.",
+      "stem": "$\\log _{4} \\frac{2}{3} + \\log _{4} 24$의 값을 구하시오.",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "2",
+    "solution": {
+      "text": "$\\log _{ 4} \\frac{2}{3} +\\log _{ 4} 24 =\\log _{ 4} \\left( \\frac{2}{3} \\times 24 \\right) =\\log _{ 4} 16 =2$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-17",
+    "meta": {
+      "id": "kice-2021-06-common-17",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 17번",
+      "track": "공통",
+      "question_no": 17,
+      "paper_question_no": 17,
+      "score": 3,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "함수$f \\left( x \\right) =x ^{3} -3x+12$가$x=a$에서 극소일 때,$a+f \\left( a \\right)$의 값을 구하시오. (단,$a$는 상수이다.)",
+      "stem": "함수$f \\left( x \\right) =x ^{3} -3x+12$가$x=a$에서 극소일 때,$a+f \\left( a \\right)$의 값을 구하시오. (단,$a$는 상수이다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "11",
+    "solution": {
+      "text": "$f'(x)=3 x^{2}-3=3(x+1)(x-1)$이므로\n\n\n| $x$ | $\\cdots$ | $-1$ | $\\cdots$ | $1$ | $\\cdots$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $f'(x)$ | $+$ | $0$ | $-$ | $0$ | $+$ |\n| $f(x)$ | $\\nearrow$ | 극대 | $\\searrow$ | 극소 | $\\nearrow$ |\n\n\n$x=1$에서 극솟값을 가지므로$a=1$\n\n$f(1)=1^{3}-3 \\times 1+12=10$\n\n$\\therefore ~a+f(a)=1+10=11$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-18",
+    "meta": {
+      "id": "kice-2021-06-common-18",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 18번",
+      "track": "공통",
+      "question_no": 18,
+      "paper_question_no": 18,
+      "score": 3,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "모든 항이 양수인 등비수열$\"\"a_{n\"}\"$에 대하여\n$a_{2}=36$,$a_{7}=\\frac{1}{3}a_{5}$\n일 때,$a_{6}$의 값을 구하시오.",
+      "stem": "모든 항이 양수인 등비수열$\"\"a_{n\"}\"$에 대하여\n$a_{2}=36$,$a_{7}=\\frac{1}{3}a_{5}$\n일 때,$a_{6}$의 값을 구하시오.",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "4",
+    "solution": {
+      "text": "$a_{2}=a_{1} r=36$\n\n$a_{1} r^{6}=\\frac{1}{3} a_{1} r^{4}$\n\n$r^{2}=\\frac{1}{3}$\n\n$a_{6}=a_{1} r^{5}=a_{1} r \\times r^{4}=36 \\times \\frac{1}{9}=4$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-19",
+    "meta": {
+      "id": "kice-2021-06-common-19",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 19번",
+      "track": "공통",
+      "question_no": 19,
+      "paper_question_no": 19,
+      "score": 3,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "수직선 위를 움직이는 점${\\mathrm{P}}$의 시각$t \\left(t \\ge 0 \\right)$에서의 속도$v \\left(t \\right)$가\n$v \\left(t \\right)=3t^{2}-4t+k$\n이다. 시각$t=0$에서 점${\\mathrm{P}}$의 위치는$0$이고, 시각$t=1$에서 점${\\mathrm{P}}$의 위치는$-3$이다. 시각$t=1$에서$t=3$까지 점${\\mathrm{P}}$의 위치의 변화량을 구하시오. (단,$k$는 상수이다.)",
+      "stem": "수직선 위를 움직이는 점${\\mathrm{P}}$의 시각$t \\left(t \\ge 0 \\right)$에서의 속도$v \\left(t \\right)$가\n$v \\left(t \\right)=3t^{2}-4t+k$\n이다. 시각$t=0$에서 점${\\mathrm{P}}$의 위치는$0$이고, 시각$t=1$에서 점${\\mathrm{P}}$의 위치는$-3$이다. 시각$t=1$에서$t=3$까지 점${\\mathrm{P}}$의 위치의 변화량을 구하시오. (단,$k$는 상수이다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "6",
+    "solution": {
+      "text": "시각$t$에서의 점${\\mathrm{P}}$의 위치를$S(t)$라 하자.\n\n$S(t) =S(0)+ \\int _{0}^{t} v(t) d t$\n$=S(0)+ \\int _{0}^{t} \\left(3 t^{2}-4 t+k \\right) d t$\n$=S(0)+ \\left[ t^{3}-2 t^{2}+k t \\right]_{0}^{t}$\n$=S(0)+t^{3}-2 t^{2}+k t \\cdots\\cdots$㉠\n\n시각$t=0$에서 점${\\mathrm{P}}$의 위치는$0$이고, 시각$t=1$에서 점${\\mathrm{P}}$의 위치는$-3$이므로$S(0)=0$,$S(1)=-3$이다.\n\n㉠에서$t=1$을 대입하면$-3=-1+k$,$k=-2$\n\n따라서$v(t)=3 t^{2}-4 t-2$이고,\n\n시각$t=1$에서$t=3$까지 점${\\mathrm{P}}$의 위치의 변화량은\n\n$\\int _{1}^{3} v(t) d t = \\int _{1}^{3} \\left(3 t^{2}-4 t-2 \\right) d t$\n$= \\left[ t^{3}-2 t^{2}-2 t \\right]_{1}^{3}$\n$=3-(-3)$\n$=6$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-20",
+    "meta": {
+      "id": "kice-2021-06-common-20",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 20번",
+      "track": "공통",
+      "question_no": 20,
+      "paper_question_no": 20,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "실수$a$와 함수$f \\left( x \\right) =x ^{3} -12x ^{2} +45x+3$에 대하여 함수\n$g \\left( x \\right) = \\int _{a} ^{x} {\\left\\{ f \\left( x \\right) -f \\left( t \\right) \\right\\} \\times \\left\\{ f \\left( t \\right) \\right\\} ^{4}} dt$\n가 오직 하나의 극값을 갖도록 하는 모든$a$의 값의 합을 구하시오.",
+      "stem": "실수$a$와 함수$f \\left( x \\right) =x ^{3} -12x ^{2} +45x+3$에 대하여 함수\n$g \\left( x \\right) = \\int _{a} ^{x} {\\left\\{ f \\left( x \\right) -f \\left( t \\right) \\right\\} \\times \\left\\{ f \\left( t \\right) \\right\\} ^{4}} dt$\n가 오직 하나의 극값을 갖도록 하는 모든$a$의 값의 합을 구하시오.",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "8",
+    "solution": {
+      "text": "$g(x) = \\int _{a}^{x} \\left\\{ f(x)-f(t) \\right\\} \\times \\left\\{ f(t) \\right\\} ^{4} d t$\n$=f(x) \\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{4} d t- \\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{5} d t$\n\n$g'(x) =f'(x) \\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{4} d t+f(x) \\times \\left\\{ f(x) \\right\\} ^{4}- \\left\\{ f(x) \\right\\} ^{5}$\n$=f'(x) \\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{4} d t$\n$= \\left(3 x^{2}-24 x+45 \\right) \\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{4} d t$\n$=3(x-3)(x-5) \\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{4} d t$\n\n$g'(x)=0$에서$x=3$또는$x=5$또는$\\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{4} d t=0$\n\n극값이 오직 하나이므로$g'(x)=0$의 근은 오직 하나이어야 한다. 즉,$\\int _{a}^{x} \\left\\{ f(t) \\right\\} ^{4} d t=0$에서,$x=3$또는$x=5$를 반드시 근으로 가져야 한다.$x=a$일 때 성립하므로$a=3$또는$a=5$이다.\n\n따라서 모든$a$값의 합은$8$이다."
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-21",
+    "meta": {
+      "id": "kice-2021-06-common-21",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 21번",
+      "track": "공통",
+      "question_no": 21,
+      "paper_question_no": 21,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "다음 조건을 만족시키는 최고차항의 계수가$1$인 이차함수$f \\left(x \\right)$가 존재하도록 하는 모든 자연수$n$의 값의 합을 구하시오.\n(가)$x$에 대한 방정식$\\left(x^{n}-64 \\right)f \\left(x \\right)=0$은 서로 다른 두 실근을 갖고, 각각의 실근은 중근이다.\n(나) 함수$f \\left(x \\right)$의 최솟값은 음의 정수이다.",
+      "stem": "다음 조건을 만족시키는 최고차항의 계수가$1$인 이차함수$f \\left(x \\right)$가 존재하도록 하는 모든 자연수$n$의 값의 합을 구하시오.",
+      "condition_box": "(가)$x$에 대한 방정식$\\left(x^{n}-64 \\right)f \\left(x \\right)=0$은 서로 다른 두 실근을 갖고, 각각의 실근은 중근이다.\n(나) 함수$f \\left(x \\right)$의 최솟값은 음의 정수이다.",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "24",
+    "solution": {
+      "text": "|  |  |\n| :---: | :---: |\n\n\n\n![21번 해설 삽입 그림](images/kice-2021-06-sol-q21_01.png)\n\n\n\n![21번 해설 삽입 그림](images/kice-2021-06-sol-q21_02.png)\n\n\n$x^{n}-64=0$의 실근은$y=x^{n}$과$y=64$의 교점의$x$좌표이다.$n$이 홀수일 때는 조건 (가)를 만족하지 못한다.\n\n$x^{n}-64=0$와$f(x)=0$은 두 개의 공통근을 가져야 하므로$y=f(x)$의 그래프는 아래와 같다. (단,$z$는 양의 정수)\n\n\n![21번 해설 삽입 그림](images/kice-2021-06-sol-q21_03.png)\n\n\n$f(x)=0$의 두 실근을$- \\alpha$,$\\alpha$라고 하면,$\\alpha ^{2}=z$\n\n$\\alpha ^{n}=64$에서$\\alpha ^{2 n}=2^{12}$이므로$z^{n}=2^{12}$을 만족하고$n$은 짝수이므로,$\\alpha ^{2}=z$(단,$z$는 정수)인 자연수$n$을 찾으면,$2$,$4$,$6$,$12$이다.\n\n따라서, 모든 자연수$n$의 값의 합은$2+4+6+12=24$이다.\n\n[다른 풀이]\n\n$\\left(x^{n}-64 \\right) f(x)=0$의 서로 다른 실근은 모두 중근이므로$n$은 짝수차임을 알 수 있다.\n\n$f(x)=(x- \\alpha )(x+ \\alpha )$라 하면$f(x)$의 최솟값이 음의 정수이므로$f(x)$의 최솟값인\n\n$f(0)=- \\alpha ^{2}$이며$\\alpha ^{2}$은 정수이다.$\\cdots\\cdots$㉠\n\n또한, (가) 조건에 의하여\n\n$\\alpha ^{n}=64=2^{6}$\n\n$\\alpha =2^{\\frac{6}{n}}$이다.$\\cdots\\cdots$㉡\n\n㉠과 ㉡에 의하여$\\alpha ^{2}=2^{\\frac{12}{n}}$이 정수이므로$n$은$12$의 약수이고,$12$의 약수인 짝수는$2$,$4$,$6$,$12$이므로 그 합은$24$이다."
+    },
+    "images": [
+      {
+        "bin_item_id": "22",
+        "file_path": "images/kice-2021-06-sol-q21_01.png",
+        "width": 429,
+        "height": 383,
+        "caption": "21번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "21",
+        "file_path": "images/kice-2021-06-sol-q21_02.png",
+        "width": 382,
+        "height": 290,
+        "caption": "21번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "20",
+        "file_path": "images/kice-2021-06-sol-q21_03.png",
+        "width": 441,
+        "height": 409,
+        "caption": "21번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-common-22",
+    "meta": {
+      "id": "kice-2021-06-common-22",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 공통 22번",
+      "track": "공통",
+      "question_no": 22,
+      "paper_question_no": 22,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "삼차함수$f(x)$가 다음 조건을 만족시킨다.\n$f(1)=4$,$f'(1) = 1$,$f'(0)>1$일 때,$f(0)=\\frac{q}{p}$이다.$p+q$의 값을 구하시오. (단,$p$와$q$는 서로소인 자연수이다.)\n(가) 방정식$f(x)=0$의 서로 다른 실근의 개수는$2$이다.\n(나) 방정식$f(x-f(x))=0$의 서로 다른 실근의 개수는$3$이다.",
+      "stem": "삼차함수$f(x)$가 다음 조건을 만족시킨다.\n$f(1)=4$,$f'(1) = 1$,$f'(0)>1$일 때,$f(0)=\\frac{q}{p}$이다.$p+q$의 값을 구하시오. (단,$p$와$q$는 서로소인 자연수이다.)",
+      "condition_box": "(가) 방정식$f(x)=0$의 서로 다른 실근의 개수는$2$이다.\n(나) 방정식$f(x-f(x))=0$의 서로 다른 실근의 개수는$3$이다.",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "61",
+    "solution": {
+      "text": "(가) 조건에 의해 극값이$0$인 삼차함수이므로 두 근을$\\alpha$,$\\beta ( \\alpha < \\beta )$라 하면 하나의 근에서 중근을 갖는다.\n\n(나) 조건에 의해$x-f(x)= \\alpha$또는$\\beta$\n\n즉,$f(x)=x- \\alpha$또는$x- \\beta$의 서로 다른 실근의 개수가$3$개이며,$f(x)$의 치역이 실수 전체이므로 각각의 직선과$2$개,$1$개 또는$1$개,$2$개의 교점을 갖는다.\n\n이때,$f(x)$의 해인$x= \\alpha$,$x= \\beta$가 방정식$f(x-f(x))=0$의 해가 되므로 이를 종합하여 그래프를 그리면 다음과 같다.\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_01.png)\n\n\n$f(x)-x+ \\alpha =k(x-1)^{2}(x- \\alpha ) (k<0)$이고\n\n이때, 직선$y=x- \\alpha$가$(1, 4)$를 지나므로$\\alpha =-3$이다.\n\n따라서$f(x)-x-3=k(x-1)^{2}(x+3) f(x)=k(x-1)^{2}(x+3)+(x+3)$이다.$f(x)=(x+3) \\left\\{ k(x-1)^{2}+1 \\right\\}$에서$x=-3(= \\alpha )$이 중근이므로$k(-3-1)^{2}+1=0$이어야 한다.\n\n따라서$k=-\\frac{1}{16}$\n\n$\\therefore ~f(0)=3 k+3=\\frac{(-3)+48}{16}=\\frac{45}{16}$\n\n$\\therefore ~p+q=61$\n\n[다른 풀이]\n\n\n|  |  |\n| :---: | :---: |\n|  |  |\n\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_02.png)\n\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_03.png)\n\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_04.png)\n\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_05.png)\n\n\n$f(x-f(x))=0$\n\n$x-f(x)= \\alpha$또는$x-f(x)= \\beta$\n\n$f(x)=x- \\alpha$또는$f(x)=x- \\beta$\n\n$f(x)-(x- \\alpha )=a(x-1)^{2}(x- \\alpha )$\n\n$f(1)=4$이므로$1- \\alpha =4$,$\\alpha =-3$\n\n$f(x)-(x+3)=a(x-1)^{2}(x+3)$\n\n$f(x)=(x+3) \\left\\{ a(x-1)^{2}+1 \\right\\}$\n\n$a(-3-1)^{2}+1=0$이므로$16 a+1=0$,$a=-\\frac{1}{16}$\n\n$f(x) =(x+3) \\left\\{ -\\frac{1}{16}(x-1)^{2}+1 \\right\\}$\n$=(x+3) \\left\\{ -\\frac{1}{16} \\left(x^{2}-2 x+1 \\right)+1 \\right\\}$\n$=(x+3) \\left\\{ -\\frac{1}{16} \\left(x^{2}-2 x+1-16 \\right) \\right\\}$\n$=(x+3)^{2} \\left\\{ -\\frac{1}{16}(x-5) \\right\\}$\n\n따라서$f(0)=9 \\times \\frac{5}{16}=\\frac{45}{16}$\n\n그러므로 구하고자 하는 값은$p=16$,$q=45$이므로\n\n$p+q=16+45=61$\n\n[다른 풀이]\n\n조건 (가)에 의하여 삼차함수$f(x)$는 다음 두 가지로 나누어 생각할 수 있다.\n\n(ⅰ)$f(x)=(x- \\alpha )^{2}(x- \\beta )$인 경우\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_06.png)\n\n\n(ⅱ)$f(x)=(x- \\alpha )^{2}(x- \\beta )$인 경우\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_07.png)\n\n\n조건 (나)로부터\n\n$x-f(x)= \\alpha$,$x-f(x)= \\beta$이므로\n\n$f(x)=x- \\alpha$,$f(x)=x- \\beta$에서 근의 개수가$3$개 이어야 한다. 즉,$y=f(x)$와$y=x- \\alpha$,$y=x- \\beta$의 교점의 개수가$3$개이어야 한다.\n\n(1)$y=f(x)$와$y=x- \\alpha$의 교점의 개수가$2$개,$y=f(x)$와$y=x- \\beta$의 교점의 개수가$1$개인 경우\n\n(2)$y=f(x)$와$y=x- \\alpha$의 교점의 개수가$2$개,$y=f(x)$와$y=x- \\beta$의 교점의 개수가$1$개인 경우\n\n두 가지 경우 중에 조건을 만족하는 경우는 (1)이면서 (ⅰ)이어야 한다.\n\n$f(1)=4$,$f'(1)=1$로부터\n\n$f'(1)=\\frac{4-0}{1-(-3)}=1$\n\n이므로$\\alpha (-3, 0)$임을 알 수 있다.\n\n\n![22번 해설 삽입 그림](images/kice-2021-06-sol-q22_08.png)\n\n\n$\\therefore ~f(x)=a(x+3)^{2}(x- \\beta )$이고$f(x)=(x+3) \\left\\{ a(x-1)^{2}+1 \\right\\}$이므로$f(x)=a(x+3)^{2}(x-5)$이고\n\n$f(1)=4$로부터\n\n$f(1)=a(1+3)^{2}(1-4)=4$,$~ \\therefore ~a=-\\frac{1}{16}$\n\n$\\therefore ~f(x)=-\\frac{1}{16}(x+3)^{2}(x-5)$\n\n$x=0$을 대입하면\n\n$f(0)=-\\frac{1}{16} \\cdot 3^{2}(-5)=\\frac{45}{16}$이므로$p=16$,$q=45$\n\n$\\therefore ~p+q=61$"
+    },
+    "images": [
+      {
+        "bin_item_id": "33",
+        "file_path": "images/kice-2021-06-sol-q22_01.png",
+        "width": 824,
+        "height": 490,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "26",
+        "file_path": "images/kice-2021-06-sol-q22_02.png",
+        "width": 378,
+        "height": 240,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "27",
+        "file_path": "images/kice-2021-06-sol-q22_03.png",
+        "width": 364,
+        "height": 182,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "28",
+        "file_path": "images/kice-2021-06-sol-q22_04.png",
+        "width": 416,
+        "height": 238,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "29",
+        "file_path": "images/kice-2021-06-sol-q22_05.png",
+        "width": 344,
+        "height": 204,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "30",
+        "file_path": "images/kice-2021-06-sol-q22_06.png",
+        "width": 521,
+        "height": 383,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "31",
+        "file_path": "images/kice-2021-06-sol-q22_07.png",
+        "width": 528,
+        "height": 421,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "32",
+        "file_path": "images/kice-2021-06-sol-q22_08.png",
+        "width": 907,
+        "height": 611,
+        "caption": "22번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-23",
+    "meta": {
+      "id": "kice-2021-06-stat-23",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 23번",
+      "track": "확률과통계",
+      "question_no": 23,
+      "paper_question_no": 23,
+      "score": 2,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "다항식$(2x+1)^5$의 전개식에서$x^3$의 계수는?\n① $20$\n② $40$\n③ $60$\n④ $80$\n⑤ $100$",
+      "stem": "다항식$(2x+1)^5$의 전개식에서$x^3$의 계수는?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $20$",
+      "② $40$",
+      "③ $60$",
+      "④ $80$",
+      "⑤ $100$"
+    ],
+    "answer": "④",
+    "solution": {
+      "text": "다항식$(2x+1)^5$의 전개식에서 일반항은\n\n${} _5{ \\mathrm{C} }_r (2x)^r (r = 0 , 1 , 2 , 3 , 4 , 5 )$\n\n$x^3$의 계수는$r =3$일 때${} _5 \\mathrm{C} _3 \\times 2^3 = 80$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-24",
+    "meta": {
+      "id": "kice-2021-06-stat-24",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 24번",
+      "track": "확률과통계",
+      "question_no": 24,
+      "paper_question_no": 24,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "어느 동아리의 학생$20$명을 대상으로 진로활동$\\mathrm{ A }$와 진로활동$\\mathrm{ B }$에 대한 선호도를 조사하였다. 이 조사에 참여한 학생은 진로활동$\\mathrm{ A }$와 진로활동$\\mathrm{ B }$중 하나를 선택하였고, 각각의 진로활동을 선택한 학생 수는 다음과 같다.\n이 조사에 참여한 학생$20$명 중에서 임의로 선택한 한 명이 진로활동$\\mathrm{ B }$를 선택한 학생일 때, 이 학생이$1$학년일 확률은?\n(단위 : 명)\n구분\n진로활동$\\mathrm{ A }$\n진로활동$\\mathrm{B}$\n합계\n$1$학년\n$7$\n$5$\n$12$\n$2$학년\n$4$\n$8$\n합계\n$11$\n$9$\n$20$\n① $\\frac{1}{2}$\n② $\\frac{5}{9}$\n③ $\\frac{3}{5}$\n④ $\\frac{7}{11}$\n⑤ $\\frac{2}{3}$",
+      "stem": "어느 동아리의 학생$20$명을 대상으로 진로활동$\\mathrm{ A }$와 진로활동$\\mathrm{ B }$에 대한 선호도를 조사하였다. 이 조사에 참여한 학생은 진로활동$\\mathrm{ A }$와 진로활동$\\mathrm{ B }$중 하나를 선택하였고, 각각의 진로활동을 선택한 학생 수는 다음과 같다.\n이 조사에 참여한 학생$20$명 중에서 임의로 선택한 한 명이 진로활동$\\mathrm{ B }$를 선택한 학생일 때, 이 학생이$1$학년일 확률은?",
+      "condition_box": "(단위 : 명)\n구분\n진로활동$\\mathrm{ A }$\n진로활동$\\mathrm{B}$\n합계\n$1$학년\n$7$\n$5$\n$12$\n$2$학년\n$4$\n$8$\n합계\n$11$\n$9$\n$20$",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{1}{2}$",
+      "② $\\frac{5}{9}$",
+      "③ $\\frac{3}{5}$",
+      "④ $\\frac{7}{11}$",
+      "⑤ $\\frac{2}{3}$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "이 동아리에서 진로활동${\\mathrm{B}}$를 선택한 학생은 모두$9$명이다. 이 동아리에서 임의로 선택한 한 명이 진로활동${\\mathrm{B}}$를 선택한 사건을${B}$,$1$학년인 사건을$C$라 하면 구하는 확률은${\\mathrm{P}} ({{C}} | {{B}} )$이다.\n\n이때,${\\mathrm{P}} ({{B}} )=\\frac{9}{20}$이고,\n\n사건${{B}} \\cap {{C}}$는 진로활동${\\mathrm{B}}$를 선택한$1$학년 학생을 선택하는 사건이므로${\\mathrm{P}} ({{B}} \\cap {{C}} )=\\frac{5}{20}$\n\n따라서 구하는 확률은\n\n$P(C | B)=\\frac{P(B \\cap C)}{P(B)}=\\frac{\\frac{5}{20}}{\\frac{9}{20}}=\\frac{5}{9}$\n\n[다른 풀이]\n\n${\\mathrm{P}} ({{C}} | {{B}} )=\\frac{n({{B}} \\cap {{C}} )}{n({{B}} )}=\\frac{5}{9}$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-25",
+    "meta": {
+      "id": "kice-2021-06-stat-25",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 25번",
+      "track": "확률과통계",
+      "question_no": 25,
+      "paper_question_no": 25,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "숫자$1 , 2 , 3 , 4 , 5$중에서 중복을 허락하여$4$개를 택해 일렬로 나열하여 만들 수 있는 모든 네 자리의 자연수 중에서 임의로 하나의 수를 선택할 때, 선택한 수가$3500$보다 클 확률은?\n① $\\frac{9}{25}$\n② $\\frac{2}{5}$\n③ $\\frac{11}{25}$\n④ $\\frac{12}{25}$\n⑤ $\\frac{13}{25}$",
+      "stem": "숫자$1 , 2 , 3 , 4 , 5$중에서 중복을 허락하여$4$개를 택해 일렬로 나열하여 만들 수 있는 모든 네 자리의 자연수 중에서 임의로 하나의 수를 선택할 때, 선택한 수가$3500$보다 클 확률은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{9}{25}$",
+      "② $\\frac{2}{5}$",
+      "③ $\\frac{11}{25}$",
+      "④ $\\frac{12}{25}$",
+      "⑤ $\\frac{13}{25}$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "전체 경우의 수는$5^{4}=625$이고, 첫 자리의 수가$4$또는$5$인 경우 각각$5^{3}$가지가 해당하고, 첫 두 자리의 수가$35$인 경우$5^{2}$가지도 해당한다. 따라서 구하는 확률은$\\frac{2 \\times 5^{3}+5^{2}}{5^{4}}=\\frac{11}{25}$이다."
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-26",
+    "meta": {
+      "id": "kice-2021-06-stat-26",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 26번",
+      "track": "확률과통계",
+      "question_no": 26,
+      "paper_question_no": 26,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "빨간색 카드$4$장, 파란색 카드$2$장, 노란색 카드$1$장이 있다. 이$7$장의 카드를 세 명의 학생에게 남김없이 나누어 줄 때,$3$가지 색의 카드를 각각 한 장 이상 받는 학생이 있도록 나누어 주는 경우의 수는? (단, 같은 색 카드끼리는 서로 구별하지 않고, 카드를 받지 못하는 학생이 있을 수 있다.)\n① $78$\n② $84$\n③ $90$\n④ $96$\n⑤ $102$",
+      "stem": "빨간색 카드$4$장, 파란색 카드$2$장, 노란색 카드$1$장이 있다. 이$7$장의 카드를 세 명의 학생에게 남김없이 나누어 줄 때,$3$가지 색의 카드를 각각 한 장 이상 받는 학생이 있도록 나누어 주는 경우의 수는? (단, 같은 색 카드끼리는 서로 구별하지 않고, 카드를 받지 못하는 학생이 있을 수 있다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $78$",
+      "② $84$",
+      "③ $90$",
+      "④ $96$",
+      "⑤ $102$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "세 명의 학생 중 한 명은$3$가지 색의 카드를 모두 받아야 하므로 카드의 개수가 적은 노란색 카드부터 나누어 주면 된다.\n\n(ⅰ) 노란색 카드를 나누어 주는 경우의 수세 명의 학생에게 중복을 허용하여 나누어 주는 경우이므로\n\n${}_{3} \\mathrm{H} _{1}={}_{3} \\mathrm{C} _{1}=3$\n\n(ⅱ) 파란색 카드를 나누어 주는 경우의 수\n$3$가지 색을 모두 받아야 하는 학생이 존재해야 하므로 파란색 카드 중$1$장을 노란색 카드를 받은 학생에게 먼저 나누어 준 후 남은$1$장을 세 명의 학생에게 중복을 허용하여 나누어 주는 경우이므로${}_{3} \\mathrm{H} _{1}={}_{3} \\mathrm{C} _{1}=3$\n\n(ⅲ) 빨간색 카드를 나누어 주는 경우의 수파란색 카드와 마찬가지로 \n$1$장의 카드를 먼저 나누어 준 후 남은$3$장을 세 명의 학생에게 중복을 허용하여 나누어 주는 경우이므로${}_{3} \\mathrm{H} _{3}={}_{5} \\mathrm{C} _{3}=10$\n\n따라서 (ⅰ), (ⅱ), (ⅲ)에서 구하는 경우의 수는\n\n$3 \\times 3 \\times 10=90$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-27",
+    "meta": {
+      "id": "kice-2021-06-stat-27",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 27번",
+      "track": "확률과통계",
+      "question_no": 27,
+      "paper_question_no": 27,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "주사위$2$개와 동전$4$개를 동시에 던질 때, 나오는 주사위의 눈의 수의 곱과 앞면이 나오는 동전의 개수가 같을 확률은?\n① $\\frac{3}{64}$\n② $\\frac{5}{96}$\n③ $\\frac{11}{192}$\n④ $\\frac{1}{16}$\n⑤ $\\frac{13}{192}$",
+      "stem": "주사위$2$개와 동전$4$개를 동시에 던질 때, 나오는 주사위의 눈의 수의 곱과 앞면이 나오는 동전의 개수가 같을 확률은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{3}{64}$",
+      "② $\\frac{5}{96}$",
+      "③ $\\frac{11}{192}$",
+      "④ $\\frac{1}{16}$",
+      "⑤ $\\frac{13}{192}$"
+    ],
+    "answer": "①",
+    "solution": {
+      "text": "주사위$2$개와 동전$4$개를 던져서 나오는 총 경우의 수는$6 ^{2} \\times 2 ^{4}$\n\n주사위의 눈의 수의 곱과 앞면이 나오는 동전의 개수가 같은 경우는 다음과 같다.\n\n(ⅰ) 앞면이 나오는 동전이$1$개인 경우앞면이 나오는 동전이 \n$1$개인 경우는${}_{4} \\mathrm{C} _{1} =4$가지주사위 눈의 수의 곱이 \n$1$인 경우는$\\left( 1 , 1 \\right)$의$1$가지\n$\\therefore 4 \\times 1=4$\n\n(ⅱ) 앞면이 나오는 동전이$2$개인 경우앞면이 나오는 동전이 \n$2$개인 경우는${}_{4} \\mathrm{C} _{2} =6$가지주사위 눈의 수의 곱이 \n$2$인 경우는$\\left( 1 , 2 \\right) , \\left( 2 , 1 \\right)$의$2$가지\n$\\therefore 6 \\times 2=12$\n\n(ⅲ) 앞면이 나오는 동전이$3$개인 경우앞면이 나오는 동전이 \n$3$개인 경우는${}_{4} \\mathrm{C} _{3} =4$가지주사위 눈의 수의 곱이 \n$3$인 경우는$\\left( 1 , 3 \\right) , \\left( 3 , 1 \\right)$의$2$가지\n$\\therefore 4 \\times 2=8$\n\n(ⅳ) 앞면이 나오는 동전이$4$개인 경우앞면이 나오는 동전이 \n$4$개인 경우는${}_{4} \\mathrm{C} _{4} =1$가지주사위 눈의 수의 곱이 \n$4$인 경우는$\\left( 1 , 4 \\right) , \\left( 2 , 2 \\right) , \\left( 4 , 1 \\right)$의 \n$3$가지\n$\\therefore 1 \\times 3=3$\n\n(ⅰ)∼(ⅳ)로부터 구하는 확률은\n\n$\\frac{4+12+8+3}{6 ^{2} \\times 2 ^{4}} = \\frac{3}{64}$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-28",
+    "meta": {
+      "id": "kice-2021-06-stat-28",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 28번",
+      "track": "확률과통계",
+      "question_no": 28,
+      "paper_question_no": 28,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "한 개의 주사위를 한 번 던져 나온 눈의 수가$3$이하이면 나온 눈의 수를 점수로 얻고, 나온 눈의 수가$4$이상이면$0$점을 얻는다. 이 주사위를 네 번 던져 나온 눈의 수를 차례로$a$,$b$,$c$,$d$라 할 때, 얻은 네 점수의 합이$4$가 되는 모든 순서쌍$\\left(a, b, c, d \\right)$의 개수는?\n① $187$\n② $190$\n③ $193$\n④ $196$\n⑤ $199$",
+      "stem": "한 개의 주사위를 한 번 던져 나온 눈의 수가$3$이하이면 나온 눈의 수를 점수로 얻고, 나온 눈의 수가$4$이상이면$0$점을 얻는다. 이 주사위를 네 번 던져 나온 눈의 수를 차례로$a$,$b$,$c$,$d$라 할 때, 얻은 네 점수의 합이$4$가 되는 모든 순서쌍$\\left(a, b, c, d \\right)$의 개수는?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $187$",
+      "② $190$",
+      "③ $193$",
+      "④ $196$",
+      "⑤ $199$"
+    ],
+    "answer": "⑤",
+    "solution": {
+      "text": "$a+b+c+d=4$가 되는 경우는\n\n$(a, b, c, d)=(1, 1, 1, 1)$,$(1, 1, 2, 0)$,$(2, 2, 0, 0)$,$(1, 3, 0, 0)$의$4$가지이다.\n\n(ⅰ)$(1, 1, 1, 1)$인 경우$1$가지\n\n(ⅱ)$(1, 1, 2, 0)$인 경우\n$\\frac{4 !}{2 !} \\times 3=36$가지$( \\because 0$이 되는 경우가$4, 5, 6$의$3$가지 )\n\n(ⅲ)$(2, 2, 0, 0)$인 경우\n$\\frac{4 !}{2 ! 2 !} \\times 3 \\times 3=54$가지\n\n(ⅳ)$(1, 3, 0, 0)$인 경우\n$\\frac{4 !}{2 !} \\times 3 \\times 3=108$가지\n\n(ⅰ)～(ⅳ)로부터 구하는 경우의 수는$1+36+54+108=199$가지\n\n[다른 풀이]\n\n(ⅰ)$(1, 1, 1, 1)$인 경우$1$가지\n\n(ⅱ)$(1, 1, 2, 0)$인 경우\n${}_{4} {\\mathrm{C}} _{2} \\times 2 \\times 3=36$가지\n\n(ⅲ)$(2, 2, 0, 0)$인 경우\n${}_{4} {\\mathrm{C}} _{2} \\times 3 \\times 3=54$가지\n\n(ⅳ)$(1, 3, 0, 0)$인 경우\n${}_{4} {\\mathrm{P}} _{2} \\times 3 \\times 3=108$가지\n\n(ⅰ)～(ⅳ)로부터 구하는 경우의 수는\n\n$1+36+54+108=199$가지"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-29",
+    "meta": {
+      "id": "kice-2021-06-stat-29",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 29번",
+      "track": "확률과통계",
+      "question_no": 29,
+      "paper_question_no": 29,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$1$부터$6$까지의 자연수가 하나씩 적혀 있는$6$개의 의자가 있다. 이$6$개의 의자를 일정한 간격을 두고 원형으로 배열할 때, 서로 이웃한$2$개의 의자에 적혀 있는 수의 곱이$12$가 되지 않도록 배열하는 경우의 수를 구하시오.\n(단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+      "stem": "$1$부터$6$까지의 자연수가 하나씩 적혀 있는$6$개의 의자가 있다. 이$6$개의 의자를 일정한 간격을 두고 원형으로 배열할 때, 서로 이웃한$2$개의 의자에 적혀 있는 수의 곱이$12$가 되지 않도록 배열하는 경우의 수를 구하시오.\n(단, 회전하여 일치하는 것은 같은 것으로 본다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "48",
+    "solution": {
+      "text": "전체 경우의 수$5! =120$가지\n\n$1$부터$6$까지의 자연수 중에서 두 수의 곱이$12$가 되는 것은$(2 , 6)$,$(3 , 4)$이다. 따라서 원형의 탁자에 의자를 배열할 때$2$번과$6$번,$3$번과$4$번이 이웃하지 않도록 배열을 하면 된다.\n\n(ⅰ)$2$번,$6$번 의자가 이웃하는 경우\n$4! \\times 2 =48$\n\n(ⅱ)$3$번,$4$번 의자가 이웃하는 경우\n$4! \\times 2 = 48$\n\n(ⅲ)$2$번과$6$번,$3$번과$4$번 의자 모두 이웃하는 경우 \n$3! \\times 2 \\times 2 = 24$\n\n(ⅰ)~(ⅲ)에 의하여 서로 이웃한$2$개의 의자에 적혀 있는 수의 곱이$12$가 되게 배열하는 경우의 수는$48+48 -24 =72$\n\n따라서 이웃한$2$개의 의자에 적혀 있는 수의 곱이$12$가 되지 않도록 배열하는 경우의 수는$120 - 72 = 48$"
+    },
+    "images": [
+      {
+        "bin_item_id": "34",
+        "file_path": "images/kice-2021-06-q29_01.png",
+        "width": 396,
+        "height": 335,
+        "caption": "29번 문항 삽입 그림"
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-stat-30",
+    "meta": {
+      "id": "kice-2021-06-stat-30",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 확률과통계 30번",
+      "track": "확률과통계",
+      "question_no": 30,
+      "paper_question_no": 30,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "숫자$1$,$2$,$3$이 하나씩 적혀 있는$3$개의 공이 들어 있는 주머니가 있다. 이 주머니에서 임의로 한 개의 공을 꺼내어 공에 적혀 있는 수를 확인한 후 다시 넣는 시행을 한다. 이 시행을$5$번 반복하여 확인한$5$개의 수의 곱이$6$의 배수일 확률이$\\frac{q}{p}$일 때,$p+q$의 값을 구하시오.(단, \n$p$와$q$는 서로소인 자연수이다.)",
+      "stem": "숫자$1$,$2$,$3$이 하나씩 적혀 있는$3$개의 공이 들어 있는 주머니가 있다. 이 주머니에서 임의로 한 개의 공을 꺼내어 공에 적혀 있는 수를 확인한 후 다시 넣는 시행을 한다. 이 시행을$5$번 반복하여 확인한$5$개의 수의 곱이$6$의 배수일 확률이$\\frac{q}{p}$일 때,$p+q$의 값을 구하시오.(단, \n$p$와$q$는 서로소인 자연수이다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "47",
+    "solution": {
+      "text": "확인한$5$개의 수에$2$가 포함되는 사건을$X$,$3$이 포함되는 사건을$Y$라 하면 구하고자하는 확률은${\\mathrm{P}}(X \\cap Y)$이다.\n\n${\\mathrm{P}}(X \\cap Y) =1-{\\mathrm{P}} \\left((X \\cap Y)^{c} \\right)$\n$=1-{\\mathrm{P}} \\left(X^{c} \\cup Y^{c} \\right)$\n$=1- \\left\\{ {\\mathrm{P}} \\left(X^{c} \\right)+{\\mathrm{P}} \\left(Y^{c} \\right)-{\\mathrm{P}} \\left(X^{c} \\cap Y^{c} \\right) \\right\\}$\n\n독립시행의 확률에 의하여${\\mathrm{P}} \\left(X^{c} \\right)= _{5} {\\mathrm{C}} _{0} \\left(\\frac{1}{3} \\right)^{0} \\left(\\frac{2}{3} \\right)^{5}=\\frac{32}{243}$마찬가지로${\\mathrm{P}} \\left(Y^{c} \\right)=\\frac{32}{243}$이다.\n\n${\\mathrm{P}} \\left(X^{c} \\cap Y^{c} \\right)= _{5} {\\mathrm{C}} _{0} \\left(\\frac{1}{3} \\right)^{5} \\left(\\frac{2}{3} \\right)^{0}=\\frac{1}{243}$\n\n따라서${\\mathrm{P}}(X \\cap Y)=1-\\frac{32}{243}-\\frac{32}{243}+\\frac{1}{243}=\\frac{180}{243}=\\frac{20}{27} \\therefore ~p+q=27+20=47$\n\n[다른 풀이]\n\n$6$의 배수가 되기 위해서$2$와$3$은$1$번 이상은 나와야 한다.\n\n(ⅰ)$1$이$0$번 뽑히는 경우\n$2$와$3$이 나올 수 있는 경우의 수는$2^{5}$\n$2$나$3$만 나오는$2$가지 경우는 제외하므로\n$2^{5}-2=30$가지.\n\n(ⅱ)$1$이$1$번 뽑히는 경우\n$1$이 나오는 경우의 수${}_{5} {\\mathrm{C}} _{1}$\n$2$와$3$이 나올 수 있는 경우의 수는$2^{4}$\n$2$나$3$만 나오는$2$가지 경우는 제외하므로\n$2^{4}-2=14$가지.\n$\\therefore ~ 14 \\times 5=70$\n\n(ⅲ)$1$이$2$번 뽑히는 경우\n$1$이 나오는 경우의 수${}_{5} {\\mathrm{C}} _{2}=10$\n$2$와$3$이 나올 수 있는 경우의 수는$2^{3}$\n$2$나$3$만 나오는$2$가지 경우는 제외하므로\n$2^{3}-2=6$가지.\n$\\therefore ~ 6 \\times 10=60$\n\n(ⅳ)$1$이$3$번 뽑히는 경우\n$1$이 나오는 경우의 수${}_{5} {\\mathrm{C}} _{3}=10$\n$2$와$3$이 나올 수 있는 경우의 수는$2^{2}$\n$2$나$3$만 나오는$2$가지 경우는 제외하므로\n$2^{2}-2=2$가지.\n$\\therefore ~2 \\times 10=20$\n\n따라서 총$180$가지\n\n전체 경우의 수는$3^{5}=243$\n\n$\\therefore ~\\frac{180}{243}=\\frac{20}{27}$,$p+q=47$"
+    },
+    "images": [
+      {
+        "bin_item_id": "35",
+        "file_path": "images/kice-2021-06-q30_01.png",
+        "width": 414,
+        "height": 435,
+        "caption": "30번 문항 삽입 그림"
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-31",
+    "meta": {
+      "id": "kice-2021-06-calc-31",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 23번",
+      "track": "미적분",
+      "question_no": 23,
+      "paper_question_no": 31,
+      "score": 2,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$\\lim _{n -> \\infty }{\\frac{1}{\\sqrt{n^2 +n+1}-n}}$의 값은?\n① $1$\n② $2$\n③ $3$\n④ $4$\n⑤ $5$",
+      "stem": "$\\lim _{n -> \\infty }{\\frac{1}{\\sqrt{n^2 +n+1}-n}}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $1$",
+      "② $2$",
+      "③ $3$",
+      "④ $4$",
+      "⑤ $5$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "$\\lim _{n -> \\infty }{\\frac{1}{\\sqrt{n^2 +n+1}-n}}$\n\n$=\\lim _{n -> \\infty }{ \\frac{\\sqrt{n^2 +n+1}+ n}{n}+1}$\n\n$=\\lim _{n -> \\infty }{ \\frac{\\sqrt{1 +\\frac{1}{n} +\\frac{1}{n^2}}+1}{1 +\\frac{1}{n}}}$\n\n$= 1+\\frac{1}{1} =2$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-32",
+    "meta": {
+      "id": "kice-2021-06-calc-32",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 24번",
+      "track": "미적분",
+      "question_no": 24,
+      "paper_question_no": 32,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "매개변수$t$로 나타내어진 곡선\n$x= e^t + \\cos t , y= \\sin t$\n에서$t=0$일 때,$\\frac{dy}{dx}$의 값은?\n① $\\frac{1}{2}$\n② $1$\n③ $\\frac{3}{2}$\n④ $2$\n⑤ $\\frac{5}{2}$",
+      "stem": "매개변수$t$로 나타내어진 곡선\n$x= e^t + \\cos t , y= \\sin t$\n에서$t=0$일 때,$\\frac{dy}{dx}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{1}{2}$",
+      "② $1$",
+      "③ $\\frac{3}{2}$",
+      "④ $2$",
+      "⑤ $\\frac{5}{2}$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "$x= e^t + \\cos t , y= \\sin t$를 각각$t$에 대하여 미분하면\n\n$\\frac{dx}{dt} = e^t -\\sin t , \\frac{dy}{dt} = \\cos t$\n\n$\\frac{dy}{dx} = \\frac{\\frac{dy}{dt}}{\\frac{dx}{dt}} = \\frac{\\cos t}{e^t - \\sin t}$\n\n$t=0$을 대입하면$\\frac{dy}{dx} =\\frac{\\cos 0}{e^0 - \\sin 0} =1$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-33",
+    "meta": {
+      "id": "kice-2021-06-calc-33",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 25번",
+      "track": "미적분",
+      "question_no": 25,
+      "paper_question_no": 33,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "원점에서 곡선$y = e ^{\\left| x \\right| }$에 그은 두 접선이 이루는 예각의 크기를$\\theta$라 할 때,$\\tan \\theta$의 값은?\n① $\\frac{e}{e ^2 +1}$\n② $\\frac{e}{e ^2 -1}$\n③ $\\frac{2e}{e ^2 +1}$\n④ $\\frac{2e}{e ^2 -1}$\n⑤ $1$",
+      "stem": "원점에서 곡선$y = e ^{\\left| x \\right| }$에 그은 두 접선이 이루는 예각의 크기를$\\theta$라 할 때,$\\tan \\theta$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{e}{e ^2 +1}$",
+      "② $\\frac{e}{e ^2 -1}$",
+      "③ $\\frac{2e}{e ^2 +1}$",
+      "④ $\\frac{2e}{e ^2 -1}$",
+      "⑤ $1$"
+    ],
+    "answer": "④",
+    "solution": {
+      "text": "$y=e^{x}$와 제$1$사분면에서 접하는 접선의 방정식을$y=m x$라 하면$y=e^{-x}$와 제$2$사분면에서 접하는 접선의 방정식은$y=-m x$이다.$y=e^{x}$와 제$1$사분면에서 접하는 접점의 좌표를$\\left(t, e^{t} \\right)$라 하면 접선의 기울기가$e^{t}$이므로 접선의 방정식은$y=e^{t}(x-t)+e^{t}$이고 원점을 지나므로$(0, 0)$을 대입하면$0=-t e^{t}+e^{t}$이다.\n\n$e^{t}(t-1)=0$에서$e^{t}>0$이므로$t=1$이고 접점의 좌표는$(1, e)$이다.\n\n따라서 두 접선의 방정식은 각각$y=e x$와$y=-e x$이다.\n\n\n![33번 해설 삽입 그림](images/kice-2021-06-sol-q33_01.png)\n\n\n$y=e x$와$y$축의 양의 방향이 이루는 각의 크기가$\\frac{\\theta }{2}$이므로$\\tan \\frac{\\theta }{2}=\\frac{1}{e}$이다.\n\n$y=e x$와$y=-e x$가 이루는 예각의 크기가$\\theta$이므로\n\n$\\tan \\theta =\\frac{2 \\tan \\frac{\\theta }{2}}{1- \\tan ^{2} \\frac{\\theta }{2}}=\\frac{\\frac{2}{e}}{1-\\frac{1}{e^{2}}}=\\frac{2 e}{e^{2}-1}$"
+    },
+    "images": [
+      {
+        "bin_item_id": "36",
+        "file_path": "images/kice-2021-06-sol-q33_01.png",
+        "width": 473,
+        "height": 531,
+        "caption": "33번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-34",
+    "meta": {
+      "id": "kice-2021-06-calc-34",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 26번",
+      "track": "미적분",
+      "question_no": 26,
+      "paper_question_no": 34,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "그림과 같이 중심이${\\mathrm{O}}_{1}$, 반지름의 길이가$1$이고 중심각의 크기가$\\frac{5 \\pi }{12}$인 부채꼴${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}{\\mathrm{O}}_{2}$가 있다. 호${\\mathrm{A}}_{1}{\\mathrm{O}}_{2}$위에 점${\\mathrm{B}}_{1}$을$\\angle {\\mathrm{A}}_{1}{\\mathrm{O}}_{1}{\\mathrm{B}}_{1}=\\frac{\\pi }{4}$가 되도록 잡고, 부채꼴${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}{\\mathrm{B}}_{1}$에 색칠하여 얻은 그림을$R _{1}$이라 하자.\n그림$R _{1}$에서 점${\\mathrm{O}}_{2}$를 지나고 선분${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}$에 평행한 직선이 직선${\\mathrm{O}}_{1}{\\mathrm{B}}_{1}$과 만나는 점을${\\mathrm{A}}_{2}$라 하자. 중심이${\\mathrm{O}}_{2}$이고 중심각의 크기가$\\frac{5 \\pi }{12}$인 부채꼴${\\mathrm{O}}_{2}{\\mathrm{A}}_{2}{\\mathrm{O}}_{3}$을 부채꼴${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}{\\mathrm{B}}_{1}$과 겹치지 않도록 그린다. 호${\\mathrm{A}}_{2}{\\mathrm{O}}_{3}$위에 점${\\mathrm{B}}_{2}$를$\\angle {\\mathrm{A}}_{2}{\\mathrm{O}}_{2}{\\mathrm{B}}_{2}=\\frac{\\pi }{4}$가 되도록 잡고, 부채꼴${\\mathrm{O}}_{2}{\\mathrm{A}}_{2}{\\mathrm{B}}_{2}$에 색칠하여 얻은 그림을$R _{2}$라 하자.\n이와 같은 과정을 계속하여$n$번째 얻은 그림$R _{n}$에 색칠되어 있는 부분의 넓이를$S _{n}$이라 할 때,$\\lim _{n \\to \\infty }S _{n}$의 값은?\n① $\\frac{3 \\pi }{16}$\n② $\\frac{7 \\pi }{32}$\n③ $\\frac{\\pi }{4}$\n④ $\\frac{9 \\pi }{32}$\n⑤ $\\frac{5 \\pi }{16}$",
+      "stem": "그림과 같이 중심이${\\mathrm{O}}_{1}$, 반지름의 길이가$1$이고 중심각의 크기가$\\frac{5 \\pi }{12}$인 부채꼴${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}{\\mathrm{O}}_{2}$가 있다. 호${\\mathrm{A}}_{1}{\\mathrm{O}}_{2}$위에 점${\\mathrm{B}}_{1}$을$\\angle {\\mathrm{A}}_{1}{\\mathrm{O}}_{1}{\\mathrm{B}}_{1}=\\frac{\\pi }{4}$가 되도록 잡고, 부채꼴${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}{\\mathrm{B}}_{1}$에 색칠하여 얻은 그림을$R _{1}$이라 하자.\n그림$R _{1}$에서 점${\\mathrm{O}}_{2}$를 지나고 선분${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}$에 평행한 직선이 직선${\\mathrm{O}}_{1}{\\mathrm{B}}_{1}$과 만나는 점을${\\mathrm{A}}_{2}$라 하자. 중심이${\\mathrm{O}}_{2}$이고 중심각의 크기가$\\frac{5 \\pi }{12}$인 부채꼴${\\mathrm{O}}_{2}{\\mathrm{A}}_{2}{\\mathrm{O}}_{3}$을 부채꼴${\\mathrm{O}}_{1}{\\mathrm{A}}_{1}{\\mathrm{B}}_{1}$과 겹치지 않도록 그린다. 호${\\mathrm{A}}_{2}{\\mathrm{O}}_{3}$위에 점${\\mathrm{B}}_{2}$를$\\angle {\\mathrm{A}}_{2}{\\mathrm{O}}_{2}{\\mathrm{B}}_{2}=\\frac{\\pi }{4}$가 되도록 잡고, 부채꼴${\\mathrm{O}}_{2}{\\mathrm{A}}_{2}{\\mathrm{B}}_{2}$에 색칠하여 얻은 그림을$R _{2}$라 하자.\n이와 같은 과정을 계속하여$n$번째 얻은 그림$R _{n}$에 색칠되어 있는 부분의 넓이를$S _{n}$이라 할 때,$\\lim _{n \\to \\infty }S _{n}$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{3 \\pi }{16}$",
+      "② $\\frac{7 \\pi }{32}$",
+      "③ $\\frac{\\pi }{4}$",
+      "④ $\\frac{9 \\pi }{32}$",
+      "⑤ $\\frac{5 \\pi }{16}$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "$R_1$에서$S_1 =\\frac{\\frac{1}{2} \\cdot 1^2 \\cdot \\pi }{4}$\n\n$R_2$에서$\\overline{O_1 A_1}$󰁚$\\overline{A_2 O_2}$이므로$\\angle O_2 A_2 O_1 = \\angle B_! O_1 A_1 =\\frac{\\pi }{4}$(엇각)\n\n따라서 삼각형$\\mathrm{O}_2 A_2 O_1$에서 사인법칙을 이용하면\n\n$\\frac{1}{\\sin \\frac{\\pi }{4}} = \\frac{\\overline{O_2 A_2}}{\\sin \\frac{\\pi }{6}} \\therefore \\overline{A_2 O_2} =\\frac{\\sqrt{2}}{2}$\n\n따라서 부채꼴의 반지름은$\\frac{\\sqrt{2}}{2}$이므로\n\n$S_2 =\\frac{\\frac{1}{2} \\cdot 1^2 \\cdot \\pi }{4} +\\frac{\\frac{1}{2} \\cdot \\left(\\frac{\\sqrt{2}}{2} \\right)^2 \\cdot \\pi }{4}$\n\n$\\vdots$\n\n따라서$S_n$은 초항이$\\frac{\\pi }{8}$이고, 공비가$\\frac{1}{2}$인 등비수열의 합이므로\n\n$\\lim _{n -> \\infty } {S _{n}} = \\frac{\\frac{\\pi }{8}}{1-\\frac{1}{2}} =\\frac{\\pi }{4}$"
+    },
+    "images": [
+      {
+        "bin_item_id": "37",
+        "file_path": "images/kice-2021-06-q34_01.png",
+        "width": 364,
+        "height": 370,
+        "caption": "34번 문항 삽입 그림"
+      },
+      {
+        "bin_item_id": "38",
+        "file_path": "images/kice-2021-06-q34_02.png",
+        "width": 363,
+        "height": 543,
+        "caption": "34번 문항 삽입 그림"
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-35",
+    "meta": {
+      "id": "kice-2021-06-calc-35",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 27번",
+      "track": "미적분",
+      "question_no": 27,
+      "paper_question_no": 35,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "두 함수$f(x)=e ^{x}$,$g(x)=k \\sin x$에 대하여 방정식$f(x)=g(x)$의 서로 다른 양의 실근의 개수가$3$일 때, 양수$k$의 값은?\n① $\\sqrt{2} e ^{\\frac{3\\pi }{2}}$\n② $\\sqrt{2} e ^{\\frac{7\\pi }{4}}$\n③ $\\sqrt{2} e ^{2\\pi }$\n④ $\\sqrt{2} e ^{\\frac{9\\pi }{4}}$\n⑤ $\\sqrt{2} e ^{\\frac{5\\pi }{2}}$",
+      "stem": "두 함수$f(x)=e ^{x}$,$g(x)=k \\sin x$에 대하여 방정식$f(x)=g(x)$의 서로 다른 양의 실근의 개수가$3$일 때, 양수$k$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\sqrt{2} e ^{\\frac{3\\pi }{2}}$",
+      "② $\\sqrt{2} e ^{\\frac{7\\pi }{4}}$",
+      "③ $\\sqrt{2} e ^{2\\pi }$",
+      "④ $\\sqrt{2} e ^{\\frac{9\\pi }{4}}$",
+      "⑤ $\\sqrt{2} e ^{\\frac{5\\pi }{2}}$"
+    ],
+    "answer": "④",
+    "solution": {
+      "text": "$f(x)=g(x)$에서 만나는 교점의$x=t$라 두면,\n\n$e^{t}=k \\sin t \\cdots\\cdots$㉠\n\n$f(x)=e^{x}$,$g(x)=k \\sin x$\n\n양변을$x$에 대하여 미분하면\n\n$f'(x)=e^{x}$,$g'(x)=k \\cos x$\n\n아래 그림과 같이 접하는 경우에 서로 다른 양의 실근의 개수가$3$가 되므로 접선의 기울기가 같다. 즉,\n\n$e^{t}=k \\cos t \\cdots\\cdots$㉡\n\n인$t$를 구하기 위해\n\n㉠, ㉡을 연립하면\n\n$k \\cos t=k \\sin t$\n\n$t=\\frac{\\pi }{4}$,$\\frac{9 \\pi }{4}$,$~ \\cdots ~ ( \\because k \\ne 0)$\n\n\n|  |  |\n| :---: | :---: |\n\n\n\n![35번 해설 삽입 그림](images/kice-2021-06-sol-q35_01.png)\n\n\n\n![35번 해설 삽입 그림](images/kice-2021-06-sol-q35_02.png)\n\n\n그림을 참고하면\n\n$t=\\frac{\\pi }{4}$일 때,$k= \\sqrt{2} e^{\\frac{\\pi }{4}}$이고 이 경우는 근이$1$개이고,\n\n$t=\\frac{9 \\pi }{4}$일 때,$k= \\sqrt{2} e^{\\frac{9 \\pi }{4}}$이고, 이경우가 근이$3$개다.\n\n$\\therefore ~k= \\sqrt{2} e^{\\frac{9 \\pi }{4}}$"
+    },
+    "images": [
+      {
+        "bin_item_id": "42",
+        "file_path": "images/kice-2021-06-sol-q35_01.png",
+        "width": 409,
+        "height": 329,
+        "caption": "35번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "43",
+        "file_path": "images/kice-2021-06-sol-q35_02.png",
+        "width": 500,
+        "height": 333,
+        "caption": "35번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-36",
+    "meta": {
+      "id": "kice-2021-06-calc-36",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 28번",
+      "track": "미적분",
+      "question_no": 28,
+      "paper_question_no": 36,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "그림과 같이 길이가$2$인 선분${\\mathrm{AB}}$를 지름으로 하는 반원의 호${\\mathrm{AB}}$위에 점${\\mathrm{P}}$가 있다. 선분${\\mathrm{AB}}$의 중점을${\\mathrm{O}}$라 할 때, 점${\\mathrm{B}}$를 지나고 선분${\\mathrm{AB}}$에 수직인 직선이 직선${\\mathrm{OP}}$와 만나는 점을${\\mathrm{Q}}$라 하고,$\\angle {\\mathrm{OQB}}$의 이등분선이 직선${\\mathrm{AP}}$와 만나는 점을${\\mathrm{R}}$라 하자.\n$\\angle O A P = \\theta$일 때, 삼각형${\\mathrm{OAP}}$의 넓이를$f \\left( \\theta \\right)$, 삼각형${\\mathrm{PQR}}$의 넓이를$g \\left( \\theta \\right)$라 하자.\n$\\lim _{ \\theta \\to 0+}\\frac{g \\left( \\theta \\right)}{\\theta ^{4} \\times f \\left( \\theta \\right)}$의 값은?$\\left(\\right.$단,$0< \\theta <\\frac{\\pi }{4} )$\n① $2$\n② $\\frac{5}{2}$\n③ $3$\n④ $\\frac{7}{2}$\n⑤ $4$",
+      "stem": "그림과 같이 길이가$2$인 선분${\\mathrm{AB}}$를 지름으로 하는 반원의 호${\\mathrm{AB}}$위에 점${\\mathrm{P}}$가 있다. 선분${\\mathrm{AB}}$의 중점을${\\mathrm{O}}$라 할 때, 점${\\mathrm{B}}$를 지나고 선분${\\mathrm{AB}}$에 수직인 직선이 직선${\\mathrm{OP}}$와 만나는 점을${\\mathrm{Q}}$라 하고,$\\angle {\\mathrm{OQB}}$의 이등분선이 직선${\\mathrm{AP}}$와 만나는 점을${\\mathrm{R}}$라 하자.\n$\\angle O A P = \\theta$일 때, 삼각형${\\mathrm{OAP}}$의 넓이를$f \\left( \\theta \\right)$, 삼각형${\\mathrm{PQR}}$의 넓이를$g \\left( \\theta \\right)$라 하자.\n$\\lim _{ \\theta \\to 0+}\\frac{g \\left( \\theta \\right)}{\\theta ^{4} \\times f \\left( \\theta \\right)}$의 값은?$\\left(\\right.$단,$0< \\theta <\\frac{\\pi }{4} )$",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $2$",
+      "② $\\frac{5}{2}$",
+      "③ $3$",
+      "④ $\\frac{7}{2}$",
+      "⑤ $4$"
+    ],
+    "answer": "①",
+    "solution": {
+      "text": "![36번 해설 삽입 그림](images/kice-2021-06-sol-q36_01.png)\n\n\n(ⅰ)$\\triangle {\\mathrm{AOP}}$는$\\overline{{\\mathrm{OA}} }= \\overline{{\\mathrm{OP}} }$이므로 이등변삼각형이므로$\\angle {\\mathrm{APO}} = \\theta$이다.그러므로 \n$\\angle {\\mathrm{AOP}} = \\pi -2 \\theta$이고\n$f( \\theta ) =\\frac{1}{2} \\times 1 \\times 1 \\times \\sin \\left(\\pi -2\\theta \\right) =\\frac{1}{2} \\sin 2 \\theta$이다.\n\n(ⅱ)$\\angle {\\mathrm{QOB}} =2 \\theta$이고$\\cos 2 \\theta =\\frac{1}{\\overline{{\\mathrm{OQ}} }}$이므로\n$\\overline{{\\mathrm{OQ}} }=\\frac{1}{\\cos 2 \\theta }$이고 ,$\\overline{{\\mathrm{OP}} }=1$이므로$\\overline{{\\mathrm{QP}} }=\\frac{1}{\\cos 2 \\theta }-1$이다.또, \n$\\triangle {\\mathrm{QOB}}$에서$\\tan 2 \\theta =\\frac{\\overline{{\\mathrm{BQ}} }}{1}$이고 선분$\\overline{{\\mathrm{AP}} }$의 연장선과 선분$\\overline{{\\mathrm{QB}} }$가 만나는 점을${\\mathrm{N}}$이라 하면,$\\triangle {\\mathrm{ABN}}$에서$\\overline{{\\mathrm{NB}} }=2 \\tan \\theta$이다. 즉,\n\n$\\overline{{\\mathrm{QN}} } = \\overline{{\\mathrm{QB}} }- \\overline{{\\mathrm{NB}} }$\n$= \\tan 2 \\theta -2 \\tan \\theta \\leftarrow$덧셈정리에 의해\n$=\\frac{2 \\tan \\theta }{1- \\tan ^{2} \\theta }-2 \\tan \\theta$\n$=2 \\tan \\theta \\left(\\frac{1}{1- \\tan ^{2} \\theta }-1 \\right)$\n$=\\frac{2 \\tan ^{3} \\theta }{1- \\tan ^{2} \\theta }$\n\n이므로\n\n($\\triangle {\\mathrm{QNP}}$의 넓이)$=\\frac{1}{2} \\times \\overline{{\\mathrm{QP}} } \\times \\overline{{\\mathrm{QN}} } \\sin \\left(\\frac{\\pi }{2}-2 \\theta \\right)$\n$=\\frac{1}{2} \\times \\frac{1- \\cos 2 \\theta }{\\cos 2 \\theta } \\times \\frac{2 \\tan ^{3} \\theta }{1- \\tan ^{2} \\theta } \\times \\cos 2 \\theta$\n$=\\frac{1}{2} \\times (1- \\cos 2 \\theta ) \\times \\frac{2 \\tan ^{3} \\theta }{1- \\tan ^{2} \\theta }$\n\n또,$\\overline{{\\mathrm{QR}} }$이 각의 이등분선이고,$\\mathrm{\\triangle } Q P R$과$\\mathrm{\\triangle } Q R N$은 높이가 같으므로 밑변의 비가 넓이의 비다.\n$\\overline{{\\mathrm{QP}} }: \\overline{{\\mathrm{QN}} }= \\overline{{\\mathrm{PR}} }: \\overline{{\\mathrm{RN}} }$이므로\n$g \\left( \\theta \\right)=\\frac{1}{2} \\times \\left(1- \\cos 2 \\theta \\right) \\times \\frac{2 \\tan ^{3} \\theta }{1- \\tan ^{2} \\theta } \\times \\frac{\\frac{1- \\cos 2 \\theta }{\\cos 2 \\theta }}{\\frac{1- \\cos 2 \\theta }{\\cos 2 \\theta }+\\frac{2 \\tan ^{3} \\theta }{1- \\tan ^{2} \\theta }}$\n$\\lim _{ \\theta \\to 0+} \\frac{g( \\theta )}{\\theta ^{4} \\times f( \\theta )}$\n$= \\lim _{ \\theta \\to 0+} \\frac{1}{2} \\times (1- \\cos 2 \\theta ) \\times \\frac{2 \\tan ^{3} \\theta }{1- \\tan ^{2} \\theta }$\n$\\times {\\frac{\\frac{1- \\cos 2 \\theta }{\\cos 2 \\theta }}{\\frac{(1-\\cos 2\\theta )}{\\cos 2\\theta }+\\frac{2\\tan ^3 \\theta }{1-\\tan ^2 \\theta }} \\times \\frac{1}{\\theta ^{4} \\times \\frac{1}{2} \\sin 2 \\theta }}$\n$= \\lim _{ \\theta \\to 0+} \\frac{1}{2} \\times \\left(\\frac{1- \\cos 2 \\theta }{(2 \\theta )^{2}} \\right) \\times 4 \\theta ^{2} \\times \\frac{\\frac{2 \\tan ^{3} \\theta }{\\theta ^{3}} \\times \\theta ^{3}}{1- \\tan ^{2} \\theta }$\n$\\times \\frac{\\frac{1-\\cos 2\\theta }{\\cos 2\\theta \\times (2\\theta )^2} \\times 4\\theta ^2}{\\frac{1-\\cos 2\\theta }{\\cos 2\\theta \\times (2\\theta )^2} \\times 4\\theta ^2 +\\frac{\\frac{2\\tan ^3 \\theta }{\\theta ^3}\\times \\theta ^3}{1-\\tan ^2 \\theta }}\\times \\frac{1}{\\frac{1}{2} \\times \\theta ^4 \\times \\frac{\\sin 2\\theta }{2\\theta } \\times 2\\theta }$\n$= \\lim _{ \\theta \\to 0+} \\frac{\\frac{1}{2} \\times \\frac{1}{2} \\times 4 \\theta ^{2} \\times 2 \\theta ^{3} \\times \\frac{2 \\theta ^{2}}{2 \\theta ^{2}-0}}{\\theta ^{5}}$\n$=2$\n\n[다른 풀이]\n\n$\\triangle {\\mathrm{AOP}}$에서$\\overline{{\\mathrm{AP}} }=2 \\cos \\theta$이므로,\n\n$f( \\theta )=\\frac{1}{2} \\times 2 \\cos \\theta \\times \\sin \\theta = \\sin \\theta \\cos \\theta$\n\n$\\triangle {\\mathrm{OQB}}$에서$\\angle {\\mathrm{QOB}} =2 \\theta$이므로$\\overline{{\\mathrm{OQ}} }= \\sec 2 \\theta$,$\\overline{{\\mathrm{QP}} }= \\sec 2 \\theta -1$\n\n$\\triangle {\\mathrm{PQR}}$에서$\\sin$법칙에 의해,\n\n$\\frac{\\sec 2 \\theta -1}{\\sin \\frac{3 \\pi }{4}}=\\frac{\\overline{{\\mathrm{QR}} }}{\\sin \\theta }$,$\\overline{{\\mathrm{QR}} }= \\sqrt{2} \\sin \\theta ( \\sec 2 \\theta -1)$\n\n$\\therefore ~g( \\theta )=\\frac{\\sqrt{2}}{2}( \\sec 2 \\theta -1)^{2} \\sin \\theta \\sin \\left(\\frac{\\pi }{4}- \\theta \\right)$\n\n$\\lim _{ \\theta \\to 0+} \\frac{g( \\theta )}{\\theta ^{4} \\times f( \\theta )} =\\frac{\\sqrt{2}}{2} \\lim _{ \\theta \\to 0+} \\frac{( \\sec 2 \\theta -1)^{2} \\sin \\theta \\sin \\left(\\frac{\\pi }{4}- \\theta \\right)}{\\theta ^{4} \\times \\sin \\theta \\cos \\theta }$\n$=\\frac{1}{2} \\lim _{ \\theta \\to 0+} \\frac{( \\sec 2 \\theta -1)^{2}}{\\theta ^{4}}$\n$=\\frac{1}{2} \\lim _{ \\theta \\to 0+} \\left(\\frac{1}{\\cos 2 \\theta } \\right)^{2} \\left(\\frac{1- \\cos 2 \\theta }{\\theta ^{2}} \\right)^{2}$\n$=\\frac{1}{2} \\lim _{ \\theta \\to 0+} \\left(\\frac{1}{\\cos 2 \\theta } \\right)^{2} \\left(\\frac{\\sin ^{2} 2 \\theta }{\\theta ^{2}} \\times \\frac{1}{1+ \\cos 2 \\theta } \\right)^{2}$\n$=\\frac{1}{2} \\times 1 \\times \\left(2^{2} \\times \\frac{1}{1+1} \\right)^{2}$\n$=2$\n\n$\\therefore ~ \\lim _{ \\theta \\to 0+} \\frac{g( \\theta )}{\\theta ^{4} \\times f( \\theta )}=2$"
+    },
+    "images": [
+      {
+        "bin_item_id": "44",
+        "file_path": "images/kice-2021-06-q36_01.png",
+        "width": 427,
+        "height": 372,
+        "caption": "36번 문항 삽입 그림"
+      },
+      {
+        "bin_item_id": "45",
+        "file_path": "images/kice-2021-06-sol-q36_01.png",
+        "width": 573,
+        "height": 523,
+        "caption": "36번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-37",
+    "meta": {
+      "id": "kice-2021-06-calc-37",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 29번",
+      "track": "미적분",
+      "question_no": 29,
+      "paper_question_no": 37,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$t> 2e$인 실수$t$에 대하여 함수$f(x) = t (\\ln x)^2 - x^2$이$x= k$에서 극대일 때, 실수$k$의 값을$g(t)$라 하면$g(t)$는 미분가능한 함수이다.$g(\\alpha ) = e^2$인 실수$\\alpha$에 대하여$\\alpha \\times \\left\\{ g'(\\alpha ) \\right\\} ^2 =\\frac{q}{p}$일 때,$p+q$의 값을 구하시오.(단, \n$p$와$q$는 서로소인 자연수이다.)",
+      "stem": "$t> 2e$인 실수$t$에 대하여 함수$f(x) = t (\\ln x)^2 - x^2$이$x= k$에서 극대일 때, 실수$k$의 값을$g(t)$라 하면$g(t)$는 미분가능한 함수이다.$g(\\alpha ) = e^2$인 실수$\\alpha$에 대하여$\\alpha \\times \\left\\{ g'(\\alpha ) \\right\\} ^2 =\\frac{q}{p}$일 때,$p+q$의 값을 구하시오.(단, \n$p$와$q$는 서로소인 자연수이다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "17",
+    "solution": {
+      "text": "$f'(g(t))=0$을 만족하며$x=g(t)$에서 부호가$(+)$에서$(-)$로 변하는 점이 극대이다.\n\n$f'(g(t))=\\frac{2}{g(t)} \\left\\{ t \\ln (g(t))- \\left\\{ g(t) \\right\\} ^{2} \\right\\} =0$\n\n따라서$g( \\alpha )=e^{2}$을 만족하는$\\alpha$에 대하여\n\n$\\alpha \\ln \\left(e^{2} \\right)- \\left(e^{2} \\right)^2 =0$\n\n$\\therefore ~ \\alpha =\\frac{1}{2} e^{4}$\n\n$h(t)=t \\ln (g(t))- \\left\\{ g(t) \\right\\} ^{2}$라 하면\n\n$h'(t)= \\ln (g(t))+t c\\frac{\\cdot {g'(t)}}{g(t)}-2 g(t) g'(t)$\n\n$t= \\alpha$일 때를 확인해보면$h( \\alpha )=0$이므로\n\n$h'( \\alpha )=2+\\frac{e^{2}}{2} g'( \\alpha )-2 e^{2} g'( \\alpha )=0$\n\n따라서$g'( \\alpha )=\\frac{4}{3 e^{2}}$이다.\n\n$\\alpha \\times \\left\\{ g'( \\alpha ) \\right\\} ^{2}=\\frac{e^{4}}{2} \\times \\left(\\frac{4}{3 e^{2}} \\right)^{2}=\\frac{8}{9}$\n\n$\\therefore ~p+q=8+9=17$\n\n[다른 풀이]\n\n$f'(x)=\\frac{2 t \\ln x}{x}-2 x$에서$f'(g(t))=0$이므로\n\n$\\frac{2 t \\ln g(t)}{g(t)}-2 g(t)=0$\n\n$t \\ln g(t)- \\left\\{ g(t) \\right\\} ^{2}=0 \\cdots\\cdots$㉠\n\n$t= \\alpha$일 때,\n\n$\\alpha \\ln g( \\alpha )- \\left\\{ g( \\alpha ) \\right\\} ^{2}=0$\n\n$\\alpha \\ln e^{2}- \\left(e^{2} \\right)^{2}=0$\n\n$2 \\alpha -e^{4}=0$\n\n$\\therefore ~ \\alpha =\\frac{e^{4}}{2}$\n\n㉠의 양변을$t$에 대하여 미분하면\n\n$\\ln g(t)+\\frac{t g'(t)}{g(t)}-2 g(t) g'(t)=0$\n\n$t= \\alpha$일 때,\n\n$\\ln g( \\alpha )+\\frac{\\alpha g'( \\alpha )}{g( \\alpha )}-2 g( \\alpha ) g'( \\alpha )=0$\n\n$\\ln e^{2}+\\frac{\\frac{e^{4}}{2} g'( \\alpha )}{e^2} -2e^2 g'(\\alpha )=0$\n\n$2+\\frac{e^{2}}{2} g'( \\alpha )-2 e^{2} g'( \\alpha )=0$\n\n$\\therefore ~g'( \\alpha )=\\frac{4}{3 e^{2}}$\n\n$\\therefore ~ \\alpha \\times \\left\\{ g'( \\alpha ) \\right\\} ^{2}=\\frac{e^{4}}{2} \\times \\left(\\frac{4}{3 e^{2}} \\right)^{2}=\\frac{e^{4}}{2} \\times \\frac{16}{9 e^{4}}=\\frac{8}{9}$\n\n$\\therefore ~ p+q=8+9=17$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-calc-38",
+    "meta": {
+      "id": "kice-2021-06-calc-38",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 미적분 30번",
+      "track": "미적분",
+      "question_no": 30,
+      "paper_question_no": 38,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "$t>\\frac{1}{2} \\mathrm{\\ln }2$인 실수$t$에 대하여 곡선$y= \\ln (1+e^2x -e^-2t )$과 직선$y=x+t$가 만나는 서로 다른 두 점 사이의 거리를$f(t)$라 할 때,$f'(\\ln 2)=\\frac{q}{p} \\sqrt{2}$이다.$p+q$의 값을 구하시오. (단,$p$와$q$는 서로소인 자연수이다.)",
+      "stem": "$t>\\frac{1}{2} \\mathrm{\\ln }2$인 실수$t$에 대하여 곡선$y= \\ln (1+e^2x -e^-2t )$과 직선$y=x+t$가 만나는 서로 다른 두 점 사이의 거리를$f(t)$라 할 때,$f'(\\ln 2)=\\frac{q}{p} \\sqrt{2}$이다.$p+q$의 값을 구하시오. (단,$p$와$q$는 서로소인 자연수이다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "11",
+    "solution": {
+      "text": "곡선$y= \\ln \\left(1+e^{2 x}-e^{-2 t} \\right)$와 직선$y=x+t$를 연립하면\n\n$\\ln \\left(1+e^{2 x}-e^{-2 t} \\right)=x+t$에서$1+e^{2 x}-e^{-2 t}=e^{x+t}$\n\n$e^{2 x}-e^{t} \\times e^{x}+1-e^{-2 t}=0$이다.\n\n$\\left(e^{x}+e^{-t} \\right) \\left(e^{x}-e^{-t} \\right)-e^{t} \\left(e^{x}-e^{-t} \\right)=0$\n\n$\\left(e^{x}-e^{-t} \\right) \\left(e^{x}+e^{-t}-e^{t} \\right)=0$이므로\n\n$e^{x}=e^{-t}$또는$e^{x}=e^{t}-e^{-t}$이다.\n\n이때,$t>\\frac{1}{2} \\ln 2$이므로$e^{t}-e^{-t}>e^{-t}$이다.\n\n$x=-t$또는$x= \\ln \\left(e^{t}-e^{-t} \\right)$이고 직선$y=x+t$의 기울기가$1$이므로$f(t)= \\sqrt{2} \\left\\{ \\ln \\left(e^{t}-e^{-t} \\right)+t \\right\\} = \\sqrt{2} \\ln \\left(e^{2 t}-1 \\right)$이다.\n\n$\\therefore ~f'(t)=\\frac{2 \\sqrt{2} e^{2 t}}{e^{2 t}-1}$,$f'( \\ln 2)=\\frac{2 \\sqrt{2} \\times 4}{4-1}=\\frac{8}{3} \\sqrt{2}$\n\n$\\therefore ~p+q=3+8=11$\n\n[다른 풀이]\n\n$t= \\ln 2$일 때, 곡선$y= \\ln \\left(1+e^{2 x}-e^{-2 t} \\right)$과 직선$y=x+t$의 교점 을 찾자.\n\n$\\ln \\left(1+e^{2 x}-e^{-2 \\ln 2} \\right)=x+ \\ln 2$\n\n$1+e^{2 x}-\\frac{1}{4}=e^{x+ \\ln 2}=2 e^{x}$\n\n$e^{2 x}-2 e^{x}+\\frac{3}{4}=0$\n\n$4 \\left(e^{x} \\right)^{2}-8 e^{x}+3=0$\n\n$\\left(2 e^{x}-1 \\right) \\left(2 e^{x}-3 \\right)=0$\n\n에서$e^{x}=\\frac{1}{2}$또는$e^{x}=\\frac{3}{2}$\n\n즉$x=- \\ln 2$또는$x= \\ln \\frac{3}{2}$이다.$\\cdots\\cdots$(*)\n\n$y= \\ln \\left(1+e^{2 x}-e^{-2 t} \\right)$와$y=x+t$의 교점을$\\alpha (t)$,$\\beta (t) ( \\alpha (t)< \\beta (t))$라 하면,\n\n$\\ln \\left(1+e^{2 \\alpha (t)}-e^{-2 t} \\right)= \\alpha (t)+t$\n\n$1+e^{2 \\alpha (t)}-e^{-2 t}=e^{ \\alpha (t)+t}$\n\n양변을$t$에 대해 미분하면\n\n$2 \\alpha'(t) e^{2 \\alpha (t)}+2 e^{-2 t}= \\left( \\alpha'(t)+1 \\right) e^{ \\alpha (t)+t}$,\n\n이때 양변에$t= \\ln 2$를 대입하면 (*)로부터$\\alpha (t)=-\\ln 2$,$\\beta (t)= \\ln \\frac{3}{2}$이므로\n\n$\\frac{1}{2} \\alpha'( \\ln 2)+\\frac{1}{2}= \\alpha'( \\ln 2)+1$\n\n$\\therefore ~ \\alpha'( \\ln 2)=-1$\n\n$\\frac{9}{2} \\beta'( \\ln 2)+\\frac{1}{2}=3 \\left( \\beta'( \\ln 2)+1 \\right)$\n\n$\\therefore ~ \\beta'( \\ln 2)=\\frac{5}{3}$\n\n두 점 사이의 기울기가$1$이므로\n\n$f(t)= \\sqrt{2}( \\beta (t)- \\alpha (t))$\n\n$\\therefore ~ f'( \\ln 2)= \\sqrt{2} \\left( \\beta'( \\ln 2)- \\alpha'( \\ln 2) \\right)=\\frac{8}{3} \\sqrt{2}$\n\n$\\therefore ~p+q=11$\n\n[다른 풀이]\n\n곡선$y= \\ln \\left(1+e^{2 x}-e^{-2 t} \\right)$과 직선$y=x+t$의 교점의$x$좌표는 방정식$\\ln \\left(1+e^{2 x}-e^{-2 t} \\right)=x+t$의 실근과 같다.\n\n$1+e^{2 x}-e^{-2 t}=e^{x+t}$\n\n$\\left(e^{x}+e^{-t} \\right) \\left(e^{x}-e^{-t} \\right)=e^{x+t}-1$\n\n$\\left(e^{x}+e^{-t} \\right) \\left(e^{x}-e^{-t} \\right)=e^{t} \\left(e^{x}-e^{-t} \\right)$\n\n$\\left(e^{x}+e^{-t} \\right) \\left(e^{x}-e^{-t} \\right)-e^{t} \\left(e^{x}-e^{-t} \\right)=0$\n\n$\\left(e^{x}+e^{-t}-e^{t} \\right) \\left(e^{x}-e^{-t} \\right)=0$\n\n$e^{x}=e^{t}-e^{-t}$또는$e^{x}=e^{-t}$\n\n$\\left(e^{t}-e^{-t} \\right)-e^{-t}=e^{t}-2 e^{-t}=g(t)$라 하자.\n\n$g'(t)=e^{t}+2 e^{-t}>0$\n\n$g \\left(\\frac{1}{2} \\ln 2 \\right)= \\sqrt{2}- \\sqrt{2}=0$\n\n$t>\\frac{1}{2} \\ln 2$일 때$g(t)>0$이므로$e^{t}-e^{-t}>e^{-t}$을 만족한다.\n\n$\\therefore ~$교점의$x$좌표는$\\beta = \\ln \\left(e^{t}-e^{-t} \\right)$,$\\alpha =-t$\n\n두 함수의 교점 사이의 거리는 기울기가$1$인 직선 위에 있으므로\n\n$f(t) = \\sqrt{2}( \\beta - \\alpha ) = \\sqrt{2} \\left( \\ln \\left(e^{t}-e^{-t} \\right)+t \\right)$\n\n$f'(t) = \\sqrt{2} \\left(\\frac{e^{t}+e^{-t}}{e^{t}-e^{-t}}+1 \\right)$\n\n$f'( \\ln 2) = \\sqrt{2} \\left(\\frac{2+\\frac{1}{2}}{2-\\frac{1}{2}}+1 \\right)$\n$= \\sqrt{2} \\left(\\frac{4+1}{4-1}+1 \\right)$\n$=\\frac{8}{3} \\sqrt{2}$\n\n$\\therefore ~p=3$,$q=8$\n\n$\\therefore ~p+q=11$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-39",
+    "meta": {
+      "id": "kice-2021-06-geom-39",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 23번",
+      "track": "기하",
+      "question_no": 23,
+      "paper_question_no": 39,
+      "score": 2,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "두 벡터${\\vec{a}} = \\left( k+3 , 3k-1 \\right)$과${\\vec{b}} = \\left( 1 , 1 \\right)$이 서로 평행할 때, 실수$k$의 값은?\n① $1$\n② $2$\n③ $3$\n④ $4$\n⑤ $5$",
+      "stem": "두 벡터${\\vec{a}} = \\left( k+3 , 3k-1 \\right)$과${\\vec{b}} = \\left( 1 , 1 \\right)$이 서로 평행할 때, 실수$k$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $1$",
+      "② $2$",
+      "③ $3$",
+      "④ $4$",
+      "⑤ $5$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "${\\vec{a}} = \\left( k+3 , 3k-1 \\right)$과${\\vec{b}} = \\left( 1 , 1 \\right)$이 서로 평행하므로${\\vec{a}} =t {\\vec{b}}$($t$는 실수)\n\n즉,$\\left( k+3 , 3k-1 \\right) =t(1 , 1)$이 성립하므로\n\n$k+3=t$,$3k-1=t$\n\n두 식을 연립하면$k+3=3k-1$\n\n$\\therefore k=2$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-40",
+    "meta": {
+      "id": "kice-2021-06-geom-40",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 24번",
+      "track": "기하",
+      "question_no": 24,
+      "paper_question_no": 40,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "타원$\\frac{x ^{2}}{8} + \\frac{y ^{2}}{4} =1$위의 점$\\left( 2 , \\sqrt{2} \\right)$에서의 접선의$x$절편은?\n① $1$\n② $\\frac{13}{4}$\n③ $\\frac{7}{2}$\n④ $\\frac{15}{4}$\n⑤ $4$",
+      "stem": "타원$\\frac{x ^{2}}{8} + \\frac{y ^{2}}{4} =1$위의 점$\\left( 2 , \\sqrt{2} \\right)$에서의 접선의$x$절편은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $1$",
+      "② $\\frac{13}{4}$",
+      "③ $\\frac{7}{2}$",
+      "④ $\\frac{15}{4}$",
+      "⑤ $4$"
+    ],
+    "answer": "⑤",
+    "solution": {
+      "text": "타원$\\frac{x ^{2}}{8} + \\frac{y ^{2}}{4} =1$위의 점$\\left( 2 , \\sqrt{2} \\right)$에서의 접선의 방정식은\n\n$\\frac{2x}{8} + \\frac{\\sqrt{2} y}{4} =1$\n\n$y=0$을 대입하면$\\frac{2x}{8} =1$이므로$x=4$\n\n즉,$x$절편은$4$\n\n[참고]\n\n$\\frac{x^2}{a^2} +\\frac{y^2}{b^2} =1$위의 점$(x_1 , y_1 )$에서의 접선의 방정식은\n\n$\\frac{x_1 x}{a^2} +\\frac{y_1 y}{b^2} =1$"
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-41",
+    "meta": {
+      "id": "kice-2021-06-geom-41",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 25번",
+      "track": "기하",
+      "question_no": 25,
+      "paper_question_no": 41,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "좌표평면 위의 두 점$\\mathrm{A}(1 , 2) , \\mathrm{B}(-3 , 5)$에 대하여\n$\\left| \\vec{\\mathrm{OP }} - {\\vec{\\mathrm{OA}}} \\right| = \\left| {\\vec{\\mathrm{AB} }} \\right|$\n를 만족시키는 점$\\mathrm{P}$가 나타내는 도형의 길이는?(단, \n$\\mathrm{O}$는 원점이다.)\n① $10 \\pi$\n② $12\\pi$\n③ $14\\pi$\n④ $16\\pi$\n⑤ $18\\pi$",
+      "stem": "좌표평면 위의 두 점$\\mathrm{A}(1 , 2) , \\mathrm{B}(-3 , 5)$에 대하여\n$\\left| \\vec{\\mathrm{OP }} - {\\vec{\\mathrm{OA}}} \\right| = \\left| {\\vec{\\mathrm{AB} }} \\right|$\n를 만족시키는 점$\\mathrm{P}$가 나타내는 도형의 길이는?(단, \n$\\mathrm{O}$는 원점이다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $10 \\pi$",
+      "② $12\\pi$",
+      "③ $14\\pi$",
+      "④ $16\\pi$",
+      "⑤ $18\\pi$"
+    ],
+    "answer": "①",
+    "solution": {
+      "text": "구하고자 하는 점${\\mathrm{P}}$를$(x, y)$라 하면\n\n$|{\\vec{{\\mathrm{OP}} }}-{\\vec{{\\mathrm{OA}} }}|=|{\\vec{{\\mathrm{AB}} }}|$이므로\n\n$|{\\vec{{\\mathrm{OP}} }}-{\\vec{{\\mathrm{OA}} }}|^{2}=|{\\vec{{\\mathrm{AB}} }}|^{2}$\n\n$|{\\vec{{\\mathrm{OP}} }}|^{2}+|{\\vec{{\\mathrm{OA}} }}|^{2}-2 {\\vec{{\\mathrm{OP}} }} \\cdot {\\vec{{\\mathrm{OA}} }}=|{\\vec{{\\mathrm{AB}} }}|^{2}$\n\n$\\left(x^{2}+y^{2} \\right)+ \\left(1^{2}+2^{2} \\right)-2(x \\times 1+2 \\times y)= \\left\\{ 1-(-3) \\right\\} ^{2}+(2-5)^{2}$\n\n$x^{2}+y^{2}-2 x-4 y-20=0$\n\n$(x-1)^{2}+(y-2)^{2}=25$이므로\n\n점${\\mathrm{P}}$는$(1, 2)$를 원의 중심으로 하고 반지름의 길이가$5$인 원이다. 따라서 점$\\mathrm{P}$가 나타내는 도형의 길이는$10 \\pi$이다.\n\n[다른 풀이]\n\n$|{\\vec{{\\mathrm{OP}} }}-{\\vec{{\\mathrm{OA}} }}|=|{\\vec{{\\mathrm{AB}} }}|$이므로$|{\\vec{{\\mathrm{AP}} }}|=|{\\vec{{\\mathrm{AB}} }}|$\n\n따라서$|{\\vec{{\\mathrm{AP}} }}|= \\sqrt{\\left\\{ 1-(-3) \\right\\} ^{2}+(2-5)^{2}}=5$\n\n점${\\mathrm{P}}$는 점${\\mathrm{A}}$로부터 거리가$5$로 일정하다.\n\n즉, 점${\\mathrm{P}}$는 점${\\mathrm{A}}$를 원의 중심으로 하고 반지름의 길이가$5$인 원이다.\n\n따라서 점${\\mathrm{P}}$가 나타내는 도형의 길이는$10 \\pi$이다."
+    },
+    "images": [],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": false,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-42",
+    "meta": {
+      "id": "kice-2021-06-geom-42",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 26번",
+      "track": "기하",
+      "question_no": 26,
+      "paper_question_no": 42,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "그림과 같이 한 변의 길이가$1$인 정육각형${\\mathrm{ABCDEF}}$에서$\\left| { \\vec{\\mathrm{AE}}}+{ \\vec{\\mathrm{BC}}} \\right|$의 값은?\n① $\\sqrt{6}$\n② $\\sqrt{7}$\n③ $2 \\sqrt{2}$\n④ $3$\n⑤ $\\sqrt{10}$",
+      "stem": "그림과 같이 한 변의 길이가$1$인 정육각형${\\mathrm{ABCDEF}}$에서$\\left| { \\vec{\\mathrm{AE}}}+{ \\vec{\\mathrm{BC}}} \\right|$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\sqrt{6}$",
+      "② $\\sqrt{7}$",
+      "③ $2 \\sqrt{2}$",
+      "④ $3$",
+      "⑤ $\\sqrt{10}$"
+    ],
+    "answer": "②",
+    "solution": {
+      "text": "![42번 해설 삽입 그림](images/kice-2021-06-sol-q42_01.png)\n\n\n그림과 같이 정육각형의 중심을$\\mathrm{O}$라 하면$\\vec{BC} = \\vec{AO}$이다.\n\n$\\left| \\mathrm{\\vec{AO}} \\right| =1 , \\left| {\\vec{AE}} \\right| =\\sqrt{3}$이고 두 벡터가 이루는 각의 크기가$30 ^\\circ$이므로$\\mathrm{\\vec{AE}} \\cdot {\\vec{AO}} =\\sqrt{3} \\times 1 \\times \\frac{\\sqrt{3}}{2} =\\frac{3}{2}$\n\n$\\left| \\vec{AE} + \\vec{BC} \\right| ^2 =\\left| \\vec{AE} + \\vec{AO} \\right| ^2$\n$=\\left| \\vec{AE} \\right| ^2 + \\left| \\vec{AO} \\right| ^2 + 2 \\vec{AE} \\cdot \\vec{AO}$\n$=1^2 + (\\sqrt{3} )^2 +2 \\times \\frac{3}{2}$\n$=7$\n\n$\\therefore \\left| \\vec{AE} + \\vec{BC} \\right| = \\sqrt{7}$"
+    },
+    "images": [
+      {
+        "bin_item_id": "46",
+        "file_path": "images/kice-2021-06-q42_01.png",
+        "width": 439,
+        "height": 394,
+        "caption": "42번 문항 삽입 그림"
+      },
+      {
+        "bin_item_id": "47",
+        "file_path": "images/kice-2021-06-sol-q42_01.png",
+        "width": 588,
+        "height": 526,
+        "caption": "42번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-43",
+    "meta": {
+      "id": "kice-2021-06-geom-43",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 27번",
+      "track": "기하",
+      "question_no": 27,
+      "paper_question_no": 43,
+      "score": 3,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "그림과 같이 쌍곡선$\\frac{x ^{2}}{a ^{2}} - \\frac{y ^{2}}{b ^{2}} =1$위의 점${\\mathrm{P}}(4 , k) (k>0)$에서의 접선이$x$축과 만나는 점을${\\mathrm{Q}}$,$y$축과 만나는 점을${\\mathrm{R}}$라 하자. 점${\\mathrm{S}}(4 , 0)$에 대하여 삼각형${\\mathrm{QOR}}$의 넓이를$A _{1}$, 삼각형${\\mathrm{PRS}}$의 넓이를$A _{2}$라 하자.$A _{1} : A _{2} =9 : 4$일 때, 이 쌍곡선의 주축의 길이는?\n(단,${\\mathrm{O}}$는 원점이고,$a$와$b$는 상수이다.)\n① $2 \\sqrt{10}$\n② $2 \\sqrt{11}$\n③ $4 \\sqrt{3}$\n④ $2 \\sqrt{13}$\n⑤ $2 \\sqrt{14}$",
+      "stem": "그림과 같이 쌍곡선$\\frac{x ^{2}}{a ^{2}} - \\frac{y ^{2}}{b ^{2}} =1$위의 점${\\mathrm{P}}(4 , k) (k>0)$에서의 접선이$x$축과 만나는 점을${\\mathrm{Q}}$,$y$축과 만나는 점을${\\mathrm{R}}$라 하자. 점${\\mathrm{S}}(4 , 0)$에 대하여 삼각형${\\mathrm{QOR}}$의 넓이를$A _{1}$, 삼각형${\\mathrm{PRS}}$의 넓이를$A _{2}$라 하자.$A _{1} : A _{2} =9 : 4$일 때, 이 쌍곡선의 주축의 길이는?\n(단,${\\mathrm{O}}$는 원점이고,$a$와$b$는 상수이다.)",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $2 \\sqrt{10}$",
+      "② $2 \\sqrt{11}$",
+      "③ $4 \\sqrt{3}$",
+      "④ $2 \\sqrt{13}$",
+      "⑤ $2 \\sqrt{14}$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "점${\\mathrm{P}} (4, k)$에서 접선의 방정식은$\\frac{4 x}{a^{2}}-\\frac{k y}{b^{2}}=1$이므로${\\mathrm{Q}} \\left(\\frac{a^{2}}{4}, 0 \\right)$이고${\\mathrm{R}} \\left(0, -\\frac{b^{2}}{k} \\right)$이다.\n\n그러므로 두 삼각형$A_{1}$과$A_{2}$의 넓이는\n\n$A_{1}=\\frac{1}{2} \\times \\frac{a^{2}}{4} \\times \\frac{b^{2}}{k}$\n\n$A_{2}=\\frac{1}{2} \\times k \\times 4=2 k$\n\n이다. 이 때$A_{1}: A_{2}=9: 4$에서\n\n$\\frac{a^{2} b^{2}}{8 k}: 2 k=9: 4$\n\n$a^{2} b^{2}=36 k^{2}$\n\n$k^{2}=\\frac{a^{2} b^{2}}{36} \\cdots\\cdots$㉠\n\n또, 점${\\mathrm{P}} (4, k)$가 쌍곡선 위의 점이므로\n\n$\\frac{16}{a^{2}}-\\frac{k^{2}}{b^{2}}=1 \\cdots\\cdots$㉡\n\n㉠, ㉡에 의하여\n\n$\\frac{16}{a^{2}}-\\frac{a^{2} b^{2}}{36 b^{2}}=1$\n\n$\\frac{16}{a^{2}}-\\frac{a^{2}}{36}=1$\n\n$\\left(a^{2}+48 \\right) \\left(a^{2}-12 \\right)=0$\n\n에서\n\n$a=2 \\sqrt{3}$\n\n$\\therefore ~2 a=4 \\sqrt{3}$"
+    },
+    "images": [
+      {
+        "bin_item_id": "48",
+        "file_path": "images/kice-2021-06-q43_01.png",
+        "width": 1040,
+        "height": 785,
+        "caption": "43번 문항 삽입 그림"
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-44",
+    "meta": {
+      "id": "kice-2021-06-geom-44",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 28번",
+      "track": "기하",
+      "question_no": 28,
+      "paper_question_no": 44,
+      "score": 4,
+      "question_type": "multiple_choice",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "두 초점이$\\mathrm{F} , F'$이고 장축의 길이가$2a$인 타원이 있다. 이 타원의 한 꼭짓점을 중심으로 하고 반지름의 길이가$1$인 원이 이 타원의 서로 다른 두 꼭짓점과 한 초점을 지날 때, 상수$a$의 값은?\n① $\\frac{\\sqrt{2}}{2}$\n② $\\frac{\\sqrt{6} -1}{2}$\n③ $\\sqrt{3} -1$\n④ $2 \\sqrt{2} -2$\n⑤ $\\frac{\\sqrt{3}}{2}$",
+      "stem": "두 초점이$\\mathrm{F} , F'$이고 장축의 길이가$2a$인 타원이 있다. 이 타원의 한 꼭짓점을 중심으로 하고 반지름의 길이가$1$인 원이 이 타원의 서로 다른 두 꼭짓점과 한 초점을 지날 때, 상수$a$의 값은?",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [
+      "① $\\frac{\\sqrt{2}}{2}$",
+      "② $\\frac{\\sqrt{6} -1}{2}$",
+      "③ $\\sqrt{3} -1$",
+      "④ $2 \\sqrt{2} -2$",
+      "⑤ $\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": "③",
+    "solution": {
+      "text": "![44번 해설 삽입 그림](images/kice-2021-06-sol-q44_01.png)\n\n\n두 초점${\\mathrm{F}}$,${\\mathrm{F}}'$의 중점을${\\mathrm{O}}$라 하고\n\n점${\\mathrm{O}}$를 타원의 중심으로 하고 두 초점이$x$축 위에 놓여있는 타원의 방정식을$\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$이라 하자.\n\n위의 그림과 같이$y$축 위에 있고$y$좌표가 양수인 타원의 꼭짓점을${\\mathrm{A}}$라 하고,$x$축 위에 있고$x$좌표가 음수인 타원의 꼭짓점을${\\mathrm{B}}$라 하고, 점${\\mathrm{B}}$에서 선분${\\mathrm{AF}}$에 내린 수선의 발을${\\mathrm{H}}$라 하자.\n\n$\\angle {\\mathrm{AFO}} = \\theta$라 하면\n\n$\\cos \\theta =\\frac{\\overline{{\\mathrm{BF}} }}{\\overline{{\\mathrm{BH}} }}=\\frac{\\overline{{\\mathrm{AF}} }}{\\overline{{\\mathrm{OF}} }}$이므로\n\n$\\frac{2}{1}=\\frac{1-a}{a} \\to \\frac{a}{2}=\\frac{1-a}{a}$\n$\\to a^{2}=2-2 a$\n$\\to a^{2}+2 a-2=0$\n\n$\\therefore ~ a= \\sqrt{3} -1 ~ \\left( \\because ~ a>0 \\right)$\n\n[다른 풀이]\n\n원의 반지름이$1$이므로\n\n$\\overline{\\mathrm{AB} }=1$에서$a^{2}+b^{2}=1 \\cdots\\cdots$㉠\n\n$\\overline{\\mathrm{BF} }=1$에서$\\sqrt{a^{2}-b^{2}}+a=1$\n\n$\\sqrt{a^{2}-b^{2}}=1-a$\n\n양변을 제곱하면$b^{2}=2 a-1 \\cdots\\cdots$㉡\n\n㉠, ㉡을 연립하면$a^{2}+2 a-2=0$\n\n$\\therefore ~ a= -1+ \\sqrt{3} ~ \\left( \\because ~ a>0 \\right)$"
+    },
+    "images": [
+      {
+        "bin_item_id": "50",
+        "file_path": "images/kice-2021-06-q44_01.png",
+        "width": 830,
+        "height": 683,
+        "caption": "44번 문항 삽입 그림"
+      },
+      {
+        "bin_item_id": "51",
+        "file_path": "images/kice-2021-06-sol-q44_01.png",
+        "width": 630,
+        "height": 504,
+        "caption": "44번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-45",
+    "meta": {
+      "id": "kice-2021-06-geom-45",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 29번",
+      "track": "기하",
+      "question_no": 29,
+      "paper_question_no": 45,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "포물선$y ^{2} =8x$와 직선$y=2x-4$가 만나는 점 중 제$1$사분면 위에 있는 점을$\\mathrm{A}$라 하자. 양수$a$에 대하여 포물선$(y-2a) ^{2} =8(x-a)$가 점$\\mathrm{A}$를 지날 때, 직선$y=2x-4$와 포물선$(y-2a) ^{2} =8(x-a)$가 만나는 점 중$\\mathrm{A}$가 아닌 점을$\\mathrm{B}$라 하자. 두 점$\\mathrm{A} , B$에서 직선$x=-2$에 내린 수선의 발을 각각$\\mathrm{C} , D$라 할 때,$\\mathrm{\\overline{AC}} + {\\overline{BD}} - {\\overline{AB}} =k$이다.$k ^{2}$의 값을 구하시오.",
+      "stem": "포물선$y ^{2} =8x$와 직선$y=2x-4$가 만나는 점 중 제$1$사분면 위에 있는 점을$\\mathrm{A}$라 하자. 양수$a$에 대하여 포물선$(y-2a) ^{2} =8(x-a)$가 점$\\mathrm{A}$를 지날 때, 직선$y=2x-4$와 포물선$(y-2a) ^{2} =8(x-a)$가 만나는 점 중$\\mathrm{A}$가 아닌 점을$\\mathrm{B}$라 하자. 두 점$\\mathrm{A} , B$에서 직선$x=-2$에 내린 수선의 발을 각각$\\mathrm{C} , D$라 할 때,$\\mathrm{\\overline{AC}} + {\\overline{BD}} - {\\overline{AB}} =k$이다.$k ^{2}$의 값을 구하시오.",
+      "condition_box": "",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "80",
+    "solution": {
+      "text": "![45번 해설 삽입 그림](images/kice-2021-06-sol-q45_01.png)\n\n\n포물선$(y-2 a)^{2}=8(x-a)$의 초점은${\\mathrm{F}}'(a+2, 2 a)$, 준선은$x=a-2$이다.\n\n점${\\mathrm{A}}$에서$x=a-2$에 내린 수선의 발을${\\mathrm{C}}'$, 점${\\mathrm{B}}$에서$x=a-2$에 내린 수선의 발을${\\mathrm{D}}'$라 하자. 그러면\n\n$\\overline{{\\mathrm{AC}} }+ \\overline{{\\mathrm{BD}} }= \\overline{{\\mathrm{AC}}'}+ \\overline{{\\mathrm{BD}}'}+2(a-4)$임을 알 수 있다.\n\n포물선의 정의에 의해$\\overline{{\\mathrm{AC}}'}= \\overline{{\\mathrm{AF}}'}$,$\\overline{{\\mathrm{BD}}'}= \\overline{{\\mathrm{BF}}'}$이므로\n\n$\\overline{{\\mathrm{AC}}'}+ \\overline{{\\mathrm{BD}}'}= \\overline{{\\mathrm{AF}}'}+ \\overline{{\\mathrm{BF}}'}= \\overline{{\\mathrm{AB}} }$이다.\n\n따라서$\\overline{{\\mathrm{AC}} }+ \\overline{{\\mathrm{BD}} }- \\overline{{\\mathrm{AB}} }= \\overline{{\\mathrm{AB}} }+2(a-4)- \\overline{{\\mathrm{AB}} }=2(a-4)$이다.\n\n이제 직선$y=2 x-4$와 포물선$y^{2}=8 x$가 만나는${\\mathrm{A}}$가 아닌 점을${\\mathrm{P}}$라 하면,$\\overline{{\\mathrm{PF}} }= \\overline{{\\mathrm{AF}}'}$이고$a-4= \\overline{{\\mathrm{AF}} }- \\overline{{\\mathrm{AF}}'}= \\overline{{\\mathrm{AF}} }- \\overline{{\\mathrm{PF}} }$이다.\n\n직선$y=2 x-4$와$x$축이 이루는 각을$\\theta$라 하면$\\tan \\theta =2$에서\n\n$\\cos \\theta =\\frac{1}{\\sqrt{5}}$이고\n\n$\\overline{{\\mathrm{AF}} }=\\frac{4}{1- \\cos \\theta }$,$\\overline{{\\mathrm{PF}} }=\\frac{4}{1+ \\cos \\theta }$이므로\n\n$\\overline{{\\mathrm{AF}} }- \\overline{{\\mathrm{PF}} }=\\frac{8 \\cos \\theta }{1- \\cos ^{2} \\theta }=\\frac{\\frac{8}{\\sqrt{5}}}{1-\\frac{1}{5}}=\\frac{40}{4 \\sqrt{5}}=2 \\sqrt{5}$이다.\n\n따라서$k=2(a-4)=4 \\sqrt{5}$이고$k^{2}=80$이다.\n\n[다른 풀이]\n\n\n![45번 해설 삽입 그림](images/kice-2021-06-sol-q45_02.png)\n\n\n$y^{2}=8 x$와$y=2 x-4$의 교점을${\\mathrm{A}}$와${\\mathrm{B}}'$라고 하면 포물선이 기울기$2$인 직선에서 평행이동하면\n\n$\\overline{{\\mathrm{AB}}'}= \\overline{{\\mathrm{AB}} }$\n\n$y^{2}=8 x$와$y=2 x-4$을 연립하여 풀면\n\n$(2 x-4)^{2}=8 x$\n\n$4 x^{2}-24 x+16=0$\n\n$x^{2}-6 x+4=0$\n\n이차방정식의 두 근을$x_{1}$,$x_{2}$라 하면\n\n$x=3 \\pm \\sqrt{5}$\n\n${\\mathrm{B}}'$의$x$좌표는$3- \\sqrt{5}$,${\\mathrm{A}}$의$x$좌표는$3+ \\sqrt{5}$이므로$\\overline{{\\mathrm{B}}'{\\mathrm{C}}'}=5- \\sqrt{5}$,$\\overline{{\\mathrm{AC}} }=5+ \\sqrt{5}$\n\n$\\overline{{\\mathrm{BD}} }$는 사다리꼴의 중점 정리에 의하여\n\n$\\overline{{\\mathrm{BD}} }= 5+3 \\sqrt{5}$\n\n$\\overline{{\\mathrm{AB}} } = \\sqrt{\\left(x_{1}-x_{2} \\right)^{2}+ \\left(y_{1}-y_{2} \\right)^{2}}$\n$\\left( \\because y_{1}-y_{2}= \\left(2 x_{1}-4 \\right)- \\left(2 x_{2}-4 \\right)=2 \\left(x_{1}-x_{2} \\right) \\right)$\n$= \\sqrt{\\left(x_{1}-x_{2} \\right)^{2}+4 \\left(x_{1}-x_{2} \\right)^{2}}$\n$= \\sqrt{5 \\left(x_{1}-x_{2} \\right)^{2}}$\n$\\left( \\because \\left(x_{1}-x_{2} \\right)^{2}= \\left(x_{1}+x_{2} \\right)^{2}-4 x_{1} x_{2}=36-16=20 \\right)$\n$= \\sqrt{5 \\times 20}=10$\n\n$\\overline{{\\mathrm{AC}} }+ \\overline{{\\mathrm{BD}} }- \\overline{{\\mathrm{AB}} }=5 \\sqrt{5}+(5+3 \\sqrt{5})-10 =4 \\sqrt{5}$\n\n이므로$k=4 \\sqrt{5}$\n\n$\\therefore k^2 =80$\n\n[다른 풀이]\n\n초점을${\\mathrm{F}}$라고 하고 또 다른 교점을${\\mathrm{A}}'$,${\\mathrm{A}}'$에서 준선에 내린 수선의 발을${\\mathrm{C}}'$이라 하자.\n\n$\\overline{{\\mathrm{AF}} }= \\alpha$,$\\overline{{\\mathrm{FA}}'}= \\beta$라 하면\n\n$\\overline{{\\mathrm{AA}}'}= \\alpha + \\beta = \\overline{{\\mathrm{AB}} }$\n\n$\\overline{{\\mathrm{A}}'{\\mathrm{C}}'}= \\beta$,$\\overline{{\\mathrm{AC}} }= \\alpha$이므로 사다리꼴 중점정리에 의해\n\n$\\overline{{\\mathrm{BD}} }=2 \\alpha - \\beta$\n\n$\\frac{1}{\\alpha }+\\frac{1}{\\beta }=\\frac{1}{p}$에 의해서\n\n$\\frac{1}{\\alpha }+\\frac{1}{\\beta }=\\frac{1}{2}$,$2( \\alpha + \\beta )= \\alpha \\beta \\cdots\\cdots$㉠\n\n기울기가$2$이므로$\\frac{2 \\sqrt{\\alpha \\beta}}{\\alpha - \\beta }=2$,$\\sqrt{\\alpha \\beta}= \\alpha - \\beta \\cdots\\cdots$㉡\n\n㉠, ㉡을 연립하면$\\alpha + \\beta =10$,$\\alpha \\beta =20$\n\n$\\overline{{\\mathrm{AC}} }+ \\overline{{\\mathrm{BD}} }- \\overline{{\\mathrm{AB}} }= \\alpha +(2 \\alpha - \\beta )-( \\alpha + \\beta )=2( \\alpha - \\beta )$\n\n㉡에 의해서$2( \\alpha - \\beta )= \\sqrt{\\alpha \\beta}=4 \\sqrt{5}$\n\n$\\therefore ~k^{2}=80$"
+    },
+    "images": [
+      {
+        "bin_item_id": "53",
+        "file_path": "images/kice-2021-06-q45_01.png",
+        "width": 934,
+        "height": 877,
+        "caption": "45번 문항 삽입 그림"
+      },
+      {
+        "bin_item_id": "54",
+        "file_path": "images/kice-2021-06-sol-q45_01.png",
+        "width": 584,
+        "height": 506,
+        "caption": "45번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "55",
+        "file_path": "images/kice-2021-06-sol-q45_02.png",
+        "width": 875,
+        "height": 760,
+        "caption": "45번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": true,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  },
+  {
+    "id": "kice-2021-06-geom-46",
+    "meta": {
+      "id": "kice-2021-06-geom-46",
+      "exam_year": 2021,
+      "school_year": 2022,
+      "organization": "평가원",
+      "target_grade": 3,
+      "month": 6,
+      "exam_name": "2021년(2022학년도) 평가원 고3 공통 06월 - 기하 30번",
+      "track": "기하",
+      "question_no": 30,
+      "paper_question_no": 46,
+      "score": 4,
+      "question_type": "subjective",
+      "source_file": "kice-2021-06.hml"
+    },
+    "content": {
+      "raw_text": "좌표평면 위의 네 점${\\mathrm{A}} \\left(2, 0 \\right)$,${\\mathrm{B}} \\left(0, 2 \\right)$,${\\mathrm{C}} \\left(-2, 0 \\right)$,${\\mathrm{D}} \\left(0, -2 \\right)$를 꼭짓점으로 하는 정사각형${\\mathrm{ABCD}}$의 네 변 위의 두 점${\\mathrm{P}}$,${\\mathrm{Q}}$가 다음 조건을 만족시킨다.\n점${\\mathrm{R}} \\left(4, 4 \\right)$에 대하여${ \\vec{\\mathrm{RP}}} \\cdot { \\vec{\\mathrm{RQ}}}$의 최댓값을$M$, 최솟값을$m$이라 할 때,$M +m$의 값을 구하시오.(단, \n${\\mathrm{O}}$는 원점이다.)\n(가)$\\left({ \\vec{\\mathrm{PQ}}} \\cdot { \\vec{\\mathrm{AB}}} \\right) \\left({ \\vec{\\mathrm{PQ}}} \\cdot { \\vec{\\mathrm{AD}}} \\right)=0$\n(나)${ \\vec{\\mathrm{OA}}} \\cdot { \\vec{\\mathrm{OP}}} \\ge -2$이고${ \\vec{\\mathrm{OB}}} \\cdot { \\vec{\\mathrm{OP}}} \\ge 0$이다.\n(다)${ \\vec{\\mathrm{OA}}} \\cdot { \\vec{\\mathrm{OQ}}} \\ge -2$이고${ \\vec{\\mathrm{OB}}} \\cdot { \\vec{\\mathrm{OQ}}} \\le 0$이다.",
+      "stem": "좌표평면 위의 네 점${\\mathrm{A}} \\left(2, 0 \\right)$,${\\mathrm{B}} \\left(0, 2 \\right)$,${\\mathrm{C}} \\left(-2, 0 \\right)$,${\\mathrm{D}} \\left(0, -2 \\right)$를 꼭짓점으로 하는 정사각형${\\mathrm{ABCD}}$의 네 변 위의 두 점${\\mathrm{P}}$,${\\mathrm{Q}}$가 다음 조건을 만족시킨다.\n점${\\mathrm{R}} \\left(4, 4 \\right)$에 대하여${ \\vec{\\mathrm{RP}}} \\cdot { \\vec{\\mathrm{RQ}}}$의 최댓값을$M$, 최솟값을$m$이라 할 때,$M +m$의 값을 구하시오.(단, \n${\\mathrm{O}}$는 원점이다.)",
+      "condition_box": "(가)$\\left({ \\vec{\\mathrm{PQ}}} \\cdot { \\vec{\\mathrm{AB}}} \\right) \\left({ \\vec{\\mathrm{PQ}}} \\cdot { \\vec{\\mathrm{AD}}} \\right)=0$\n(나)${ \\vec{\\mathrm{OA}}} \\cdot { \\vec{\\mathrm{OP}}} \\ge -2$이고${ \\vec{\\mathrm{OB}}} \\cdot { \\vec{\\mathrm{OP}}} \\ge 0$이다.\n(다)${ \\vec{\\mathrm{OA}}} \\cdot { \\vec{\\mathrm{OQ}}} \\ge -2$이고${ \\vec{\\mathrm{OB}}} \\cdot { \\vec{\\mathrm{OQ}}} \\le 0$이다.",
+      "question_text": ""
+    },
+    "choices": [],
+    "answer": "48",
+    "solution": {
+      "text": "![46번 해설 삽입 그림](images/kice-2021-06-sol-q46_01.png)\n\n\n조건 (가)에 의해서${\\vec{{\\mathrm{AB}} }} \\perp {\\vec{{\\mathrm{PQ}} }}$이거나${\\vec{{\\mathrm{AD}} }} \\perp {\\vec{{\\mathrm{PQ}} }}$이어야 한다. 조건 (나)에 의해서 점${\\mathrm{P}}$는 선분${\\mathrm{BE}}$또는 선분${\\mathrm{AB}}$위에 있어야 한다.\n\n조건 (다)에 의해서 점${\\mathrm{Q}}$는 선분${\\mathrm{DF}}$또는 선분${\\mathrm{AD}}$위에 있어야 한다.\n\n위 조건을 모두 만족시키는 경우는 다음과 같다.\n\n(ⅰ) 점${\\mathrm{P}}$가$(2, 0)$이고 점${\\mathrm{Q}}$가 선분${\\mathrm{AD}}$위에 있을 때\n\n${\\vec{{\\mathrm{RP}} }} \\cdot {\\vec{{\\mathrm{RQ}} }} =(-2, -4) \\cdot (x-4, y-4)$\n$=-2 x+8-4 y+16$\n$=-2 x-4(x-2)+24 ~ ( \\because y=x-2)$\n$=-6 x+32 ~ (0 \\le x \\le 2)$\n\n$M=32$,$m=20$\n\n(ⅱ) 점${\\mathrm{Q}}$가$(2, 0)$이고 점${\\mathrm{P}}$가 선분${\\mathrm{AB}}$위에 있을 때\n\n${\\vec{{\\mathrm{RP}} }} \\cdot {\\vec{{\\mathrm{RQ}} }} =(x-4, y-4) \\cdot (-2, -4)$\n$=-2 x+8-4 y+16$\n$=-2 x-4(-x+2)+24 ~ ( \\because y=-x+2)$\n$=2 x+16(0 \\le x \\le 2)$\n\n$M=20$,$m=16$\n\n(ⅲ) 점${\\mathrm{P}}$가 선분${\\mathrm{BE}}$위에 있고 점${\\mathrm{Q}}$가 선분${\\mathrm{AD}}$에서 점${\\mathrm{A}}$와${\\mathrm{AD}}$의 중점 사이를 움직일 때${\\mathrm{P}} (t, t+2)$,${\\mathrm{Q}} (t+2, t)(-1 \\le t \\le 0)$이므로\n\n${\\vec{{\\mathrm{RP}} }} \\cdot {\\vec{{\\mathrm{RQ}} }} =(t-4, t-2) \\cdot (t-2, t-4)$\n$=2(t-2)(t-4)$\n\n$t=-1$일 때$M=30$,$t=0$일 때$m=16$\n\n(ⅳ) 점${\\mathrm{P}}$가 선분${\\mathrm{AB}}$에서 점${\\mathrm{A}}$와${\\mathrm{AB}}$의 중점 사이를 움직이고 점${\\mathrm{Q}}$가 선분${\\mathrm{DF}}$위에 있을 때\n${\\mathrm{P}} (t, 2-t)$,${\\mathrm{Q}} (t-2, -t)(1 \\le t \\le 2)$이므로\n\n${\\vec{{\\mathrm{RP}} }} \\cdot {\\vec{{\\mathrm{RQ}} }} =(t-4, -t-2) \\cdot (t-6, -t-4)$\n$= t^{2}-10 t+24+t^{2}+6 t+8$\n$=2(t-1)^{2}+30$\n\n$t=2$일 때$M=32$,$t=2$일 때$m=30$\n\n(ⅰ)～(ⅳ)에 의해서${\\vec{{\\mathrm{RP}} }} \\cdot {\\vec{{\\mathrm{RQ}} }}$의 최댓값$M=32$,$m=16$이므로\n\n$M+m=48$\n\n[다른 풀이]\n\n(가)에서$({\\vec{{\\mathrm{PQ}} }} \\cdot {\\vec{{\\mathrm{AB}} }})({\\vec{{\\mathrm{PQ}} }} \\cdot {\\vec{{\\mathrm{AD}} }})=0$이므로\n\n${\\vec{{\\mathrm{PQ}} }} \\cdot {\\vec{{\\mathrm{AB}} }}=0$또는${\\vec{{\\mathrm{PQ}} }} \\cdot {\\vec{{\\mathrm{AD}} }}=0$\n\n즉,${\\vec{{\\mathrm{PQ}} }} \\perp {\\vec{{\\mathrm{AB}} }}$또는${\\vec{{\\mathrm{PQ}} }} \\perp {\\vec{{\\mathrm{AD}} }}$\n\n\n![46번 해설 삽입 그림](images/kice-2021-06-sol-q46_02.png)\n\n\n(ⅰ)${\\vec{{\\mathrm{PQ}} }} \\perp {\\vec{{\\mathrm{AB}} }}$일 때,\n\n${\\vec{{\\mathrm{OB}} }} \\cdot {\\vec{{\\mathrm{OP}} }} \\ge 0$이므로 점${\\mathrm{P}}$는 선분$\\overline{{\\mathrm{AB}} }$위에 있고 점${\\mathrm{Q}}$는 선분$\\overline{{\\mathrm{CD}} }$위에 있다.또, \n${\\vec{{\\mathrm{OA}} }}$와${\\vec{{\\mathrm{OP}} }}$가 이루는 각이 예각이므로${\\vec{{\\mathrm{OA}} }} \\cdot {\\vec{{\\mathrm{OP}} }} \\ge 0$점 \n${\\mathrm{Q}}$가 선분$\\overline{{\\mathrm{CD}} }$위에 있으므로 점${\\mathrm{Q}}$는$\\overline{{\\mathrm{OQ}} }=(t, -t-2)$로 두면\n${\\vec{{\\mathrm{OA}} }} \\cdot {\\vec{{\\mathrm{OQ}} }} =(2, 0) \\cdot (t, -t-2) =2 t \\ge -2$\n$\\therefore ~t \\ge -1$이 때, \n${\\vec{{\\mathrm{OB}} }} \\cdot {\\vec{{\\mathrm{OQ}} }} \\le 0$점 \n${\\mathrm{P}}$,${\\mathrm{Q}}$는$y=-x$에 대칭이므로\n${\\vec{{\\mathrm{OQ}} }}=(t, -t-2)(-1 \\le t \\le 0)$에서${\\vec{{\\mathrm{OP}} }}=(t+2, -t)$따라서 \n${\\vec{{\\mathrm{RP}} }}=(t-2, -t-4)$,${\\vec{{\\mathrm{RQ}} }}=(t-4, -t-6)$이다.\n\n${\\vec{{\\mathrm{RP}} }} \\cdot {\\vec{{\\mathrm{RQ}} }} =(t-2, -t-4) \\cdot (t-4, -t-6)$\n$=2 t^{2}+4 t+32$\n$=2(t+1)^{2}+30$\n\n$-1 \\le t \\le 0$에서$t=0$일 때, 즉 점${\\mathrm{P}} (2, 0)$,${\\mathrm{Q}} (0, -2)$일 때, 최댓값$M=32$\n$t=-1$일 때, 즉 점${\\mathrm{P}} (1, 1)$,${\\mathrm{Q}} (-1, -1)$일 때, 최솟값$m=30$\n\n\n![46번 해설 삽입 그림](images/kice-2021-06-sol-q46_03.png)\n\n\n(ⅱ)${\\vec{{\\mathrm{PQ}} }} \\perp {\\vec{{\\mathrm{AD}} }}$일 때,\n(ⅰ)과 똑같은 방법으로 하면\n\n${\\vec{{\\mathrm{OB}} }} \\cdot {\\vec{{\\mathrm{OP}} }} \\ge 0$이므로 점${\\mathrm{P}}$는 선분$\\overline{{\\mathrm{BC}} }$위에 있고 점${\\mathrm{Q}}$는 선분$\\overline{{\\mathrm{AD}} }$위에 있다.또, \n${\\vec{{\\mathrm{OB}} }}$와${\\vec{{\\mathrm{OP}} }}$가 이루는 각이 예각이므로${\\vec{{\\mathrm{OB}} }} \\cdot {\\vec{{\\mathrm{OP}} }} \\ge 0$점 \n${\\mathrm{P}}$가 선분$\\overline{{\\mathrm{BC}} }$위에 있으므로 점${\\mathrm{P}}$는${\\vec{{\\mathrm{OP}} }}=(t, t+2)$로 두면\n${\\vec{{\\mathrm{OA}} }} \\cdot {\\vec{{\\mathrm{OQ}} }} =(2, 0) \\cdot (t, t+2) =2 t \\ge -2$\n$\\therefore ~t \\ge -1$이 때, \n$\\mathrm{\\vec{O A}} \\cdot {\\vec{O Q}} \\ge 0$점 \n${\\mathrm{P}}$,${\\mathrm{Q}}$는$y=x$에 대칭이므로\n${\\vec{{\\mathrm{OP}} }}=(t, t+2)(-1 \\le t \\le 0)$에서${\\vec{{\\mathrm{OQ}} }}=(t, t+2)$따라서 \n${\\vec{{\\mathrm{RP}} }}=(t-4, t-2)$,${\\vec{{\\mathrm{RQ}} }}=(t-2, t-4)$이다.\n\n${\\vec{{\\mathrm{RP}} }} \\cdot {\\vec{{\\mathrm{RQ}} }} =(t-4, t-2) \\cdot (t-2, t-4)$\n$=2(t-3)^{2}-2 ~ (-1 \\le t \\le 0)$\n\n$-1 \\le t \\le 0$에서$t=0$일 때, 즉 점${\\mathrm{P}} (0, 2)$,${\\mathrm{Q}} (2, 0)$일 때, 최솟값$m=16$\n$t=-1$일 때, 즉 점${\\mathrm{P}} (-1, 1)$,${\\mathrm{Q}} (1, -1)$일 때, 최댓값$M=32$\n\n(ⅰ), (ⅱ)에서 최댓값$M=32$, 최솟값$m=16$이므로\n\n$\\therefore ~M+m=48$"
+    },
+    "images": [
+      {
+        "bin_item_id": "56",
+        "file_path": "images/kice-2021-06-sol-q46_01.png",
+        "width": 640,
+        "height": 567,
+        "caption": "46번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "57",
+        "file_path": "images/kice-2021-06-sol-q46_02.png",
+        "width": 527,
+        "height": 451,
+        "caption": "46번 해설 삽입 그림",
+        "is_solution": true
+      },
+      {
+        "bin_item_id": "58",
+        "file_path": "images/kice-2021-06-sol-q46_03.png",
+        "width": 529,
+        "height": 473,
+        "caption": "46번 해설 삽입 그림",
+        "is_solution": true
+      }
+    ],
+    "verification": {
+      "has_unparsed_equation": false,
+      "has_image": true,
+      "is_watermark_cleaned": true,
+      "status": "ready"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+# Python virtual environment & cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# HyperFrames render cache / temp state
+**/.hyperframes/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
